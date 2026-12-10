@@ -1,0 +1,796 @@
+{
+ "copied": "2026-12-10",
+ "files": {
+  "/": {
+   "bytes": 2837,
+   "saved_as": "zoegent-live.html",
+   "sha256": "40f0ff98454930992809c23e4d5e33e8061a7f0db34342c23a8af3e68adc0b98"
+  },
+  "/zoegent-assets/zoegent-red-B8X_vxCz.js": {
+   "bytes": 8337284,
+   "sha256": "7101f845477e026ea31fcf93fe970010bd6eabf572d1853b610fcef224a1090a",
+   "type": "application/javascript; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-UA-Bhoocf7p.svg": {
+   "bytes": 11486,
+   "sha256": "562a0e57e1e7bcca8f66567d785e16d7d3dccb13b7157b5bafc1332f90ab30e1",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-style-DwCwaE_e.css": {
+   "bytes": 1187898,
+   "sha256": "ccf891306d62daae9b42ca9fbc97b8c60b96e3dd6e5b44e1d07a3b4102f291a6",
+   "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-zoegent-app-icon-BKMf5ZLF.png": {
+   "bytes": 16184,
+   "sha256": "847edfd30c38e832675367a131a75a68bc92af0ca0ecae20e94ad58a77080de2",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-zoegent-favicon-CjWJvrY0.png": {
+   "bytes": 3010,
+   "sha256": "96d7c7a4dcdef5d902ee357b12b22f12d130af9b55dff292d307564fc3e08dff",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-zoegent-og-Bd6wPGMS.png": {
+   "bytes": 177622,
+   "sha256": "da615d47afd13ee11641d7c2802a44d5ac058f2943417e2d3b770cf88d896ee3",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-zoegent-sw-DRfQBb1I.js": {
+   "bytes": 5061,
+   "sha256": "468fa98adc5917c64c1ed58defd440eb040abbb4269dc1e9017b44e63af85480",
+   "type": "application/javascript; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-zoegent-wordmark-black-p9yP90lb.png": {
+   "bytes": 31231,
+   "sha256": "0d919fc053e9823bed769f6c134e6f73b9c16940290d7f9b7b0ca20e7a24a5fb",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-zoegent-wordmark-white-DMSBVjfX.png": {
+   "bytes": 32237,
+   "sha256": "377f9b6b41b933968a90fcfeb537ad4cbffa805cf697779266c9eed2af5db268",
+   "type": "image/png"
+  },
+  "/zoegent/brands/1800contacts.svg": {
+   "bytes": 2168,
+   "sha256": "deafe363eecf57a116d44165ae47d80c6a4561b81019b632a11929258ee57b76",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/1800flowers.png": {
+   "bytes": 3190,
+   "sha256": "d17e3623379369d180f7d8e44dec7ee094bef9cefac4a999bd4e3fb2fe6d6024",
+   "type": "image/png"
+  },
+  "/zoegent/brands/adidas.svg": {
+   "bytes": 258,
+   "sha256": "1cfc7917256da3b88540c76c03601ae14bfbbbad9f9ea5dfd8b002e94b90d05b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/airbnb.svg": {
+   "bytes": 1378,
+   "sha256": "730875628a7f14b9682469d0a1da3a66397029c3e46b43540e3d3de5af11b2dd",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/albertsons-app.png": {
+   "bytes": 66520,
+   "sha256": "09571e68976db0de18405eecf39dee5a6ea65efbaffcd5ec1a396e820cca6a50",
+   "type": "image/png"
+  },
+  "/zoegent/brands/aldi-app.png": {
+   "bytes": 141671,
+   "sha256": "ddbf7adbad9819ba2707c062670897a362e50f866ce3565fc43cc2cd9a3c02b8",
+   "type": "image/png"
+  },
+  "/zoegent/brands/aliexpress.svg": {
+   "bytes": 2393,
+   "sha256": "e76ba32ac5be42532428e2038387191d9acafd12fe0bccb6be1b63467b38b29b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/amazon-app.png": {
+   "bytes": 77738,
+   "sha256": "3acc3f52c6d30fe1931b77667409a741ac3f1c0a2eb9407d1f9a55a793235b51",
+   "type": "image/png"
+  },
+  "/zoegent/brands/amazonfresh.png": {
+   "bytes": 626,
+   "sha256": "16e0cf788f38cc23c8bff63d2e6dd2db47ec703aee5de597022278d1804e0976",
+   "type": "image/png"
+  },
+  "/zoegent/brands/amazonpharmacy.png": {
+   "bytes": 1664,
+   "sha256": "a9d563950552312d477ff490cd76b857d6c7308196453197f8df259f9694fc29",
+   "type": "image/png"
+  },
+  "/zoegent/brands/amctheatres.png": {
+   "bytes": 30137,
+   "sha256": "be4b8b3b2487d8b7105b2d5220d0c47370dd6c66635030da5891887605ccc41c",
+   "type": "image/png"
+  },
+  "/zoegent/brands/americanairlines.svg": {
+   "bytes": 608,
+   "sha256": "c08aace89a3cae110f653c9374d5dd1d0e59a96dd7d1f194b10361f5a82d69b3",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/amtrak-app.png": {
+   "bytes": 46673,
+   "sha256": "35e84cb0f232318b720b7d4ef29bb014f3fe66d00caadd043a30d521f5ffe5b1",
+   "type": "image/png"
+  },
+  "/zoegent/brands/angi.png": {
+   "bytes": 1767,
+   "sha256": "c678f7acb47a094f5e60373910605844749f8dc42e30ff5077f833e6c23346bf",
+   "type": "image/png"
+  },
+  "/zoegent/brands/applestore-app.png": {
+   "bytes": 117077,
+   "sha256": "f4273c4f8150bedbc99414cf262481fa782572649675093d96e4bb988070d87b",
+   "type": "image/png"
+  },
+  "/zoegent/brands/barkbox.png": {
+   "bytes": 833,
+   "sha256": "c57ddee29d10d93062eb390a2e1e6c11496be031f7269637276a328454e158fa",
+   "type": "image/png"
+  },
+  "/zoegent/brands/bathbodyworks.png": {
+   "bytes": 925,
+   "sha256": "1a3fe49406d3f406f401006c82065afc7e2fcbaafae189b694a0b56669253c48",
+   "type": "image/png"
+  },
+  "/zoegent/brands/bestbuy-app.png": {
+   "bytes": 105467,
+   "sha256": "f25f21c91a114746a5119367b03af4db25a8fcfdd83f8ebf090c459cbf308bed",
+   "type": "image/png"
+  },
+  "/zoegent/brands/bhphoto-app.png": {
+   "bytes": 44691,
+   "sha256": "48a0019b8a3815051738241c34756955ccaf434e7d100596d889f9620c9a0719",
+   "type": "image/png"
+  },
+  "/zoegent/brands/blueapron.png": {
+   "bytes": 4543,
+   "sha256": "185f023f26c1b3150e802dfa4c4e7f904e45a9a9231c97a58188691bbb808b60",
+   "type": "image/png"
+  },
+  "/zoegent/brands/bookingcom.svg": {
+   "bytes": 689,
+   "sha256": "3fd5f5120e028e9124f72049912b36125fa58020870492b444e694254fb0380b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/capsule.png": {
+   "bytes": 3258,
+   "sha256": "0e32dad2512e4466c4552a7605344f01e4ae25217328b322dae7f3f08039fe37",
+   "type": "image/png"
+  },
+  "/zoegent/brands/caviar-app.png": {
+   "bytes": 67786,
+   "sha256": "946804fe8536d8327146352f3ff2a870db836b19d615546c2783cfe92b6f1985",
+   "type": "image/png"
+  },
+  "/zoegent/brands/chewy.png": {
+   "bytes": 16660,
+   "sha256": "6f031fe9bceb8a769638f516294e30262c6ddfda2375df0e9f55b82c78b45443",
+   "type": "image/png"
+  },
+  "/zoegent/brands/chickfila-app.png": {
+   "bytes": 196286,
+   "sha256": "a88e0df2c539e7c39c41e3845cfa15cd6be7c08d32fb48c1486bbced82bb9458",
+   "type": "image/png"
+  },
+  "/zoegent/brands/chipotle-app.png": {
+   "bytes": 161113,
+   "sha256": "226a0602d49d6d4ec8098e5c6443e1c4c34db2e21044ade68f6c49882f1147fe",
+   "type": "image/png"
+  },
+  "/zoegent/brands/costco.svg": {
+   "bytes": 756,
+   "sha256": "ed44bf117f977bcaa09ceac515ad5a019889441adda17bed9c760f4c6930ad7e",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/cratebarrel.png": {
+   "bytes": 6264,
+   "sha256": "3307e002391878cbca4a227a6a2cc251d57285ab6a50351f34ed92362ee651b6",
+   "type": "image/png"
+  },
+  "/zoegent/brands/curb-app.png": {
+   "bytes": 47418,
+   "sha256": "b3ac6b830c0cb77c2f6df42ed1da202824a0ac77e0eec16b4af4c6a08d50c9a1",
+   "type": "image/png"
+  },
+  "/zoegent/brands/cvs-app.png": {
+   "bytes": 78767,
+   "sha256": "bcca5e9e111a33ba74ebe5182ffc23cd6777388283bf7668e8673fc5e915e28e",
+   "type": "image/png"
+  },
+  "/zoegent/brands/delta.svg": {
+   "bytes": 996,
+   "sha256": "e3fe1fbc7397062765bdc88554a41fe5e0bebcc4a435647e1bdfa12430e16f0b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/dickssportinggoods.png": {
+   "bytes": 54633,
+   "sha256": "ae0d61d0e1f3e9e932c0534a5d60b710f093d6dd800d0901793dea49532cb661",
+   "type": "image/png"
+  },
+  "/zoegent/brands/dollargeneral-app.png": {
+   "bytes": 50146,
+   "sha256": "70299486d4db7d0017358f4ce384c7b04269164627e6b853bc04a0695c5cddce",
+   "type": "image/png"
+  },
+  "/zoegent/brands/dollarshaveclub.png": {
+   "bytes": 2518,
+   "sha256": "aa6359ca939e61d058224444075077a291d1a548a6195019a682f7084c1a8078",
+   "type": "image/png"
+  },
+  "/zoegent/brands/dominos-app.png": {
+   "bytes": 169631,
+   "sha256": "48c44276978285967cc61d952b21d07d63a83ca0f96cadda7e7899062853c231",
+   "type": "image/png"
+  },
+  "/zoegent/brands/doordash.svg": {
+   "bytes": 371,
+   "sha256": "e20dcdb67abbdbdebf0506e05fefce874b5b9bbdf1e37fd4f7437241d86fe524",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/dunkin.svg": {
+   "bytes": 1831,
+   "sha256": "9bf7ded0c3a640e1259d832961886ced56a611e5ae1276466911bb1e9a491138",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/ebay.svg": {
+   "bytes": 1283,
+   "sha256": "4f7e56c62a82e464de70b405e09eb7bc9d5c2036aef069acfcfae9f3efcf53fa",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/ediblearrangements.png": {
+   "bytes": 12760,
+   "sha256": "61cbaaaa752a4a13f6b836398ff83b6f4f4ede2ad5ce17089df0722edecbcfd1",
+   "type": "image/png"
+  },
+  "/zoegent/brands/enterprise-app.png": {
+   "bytes": 74729,
+   "sha256": "d026d7b195a6f17f4083c3464c04b1fddcb75dfd92563934ba5aeeb29f63652c",
+   "type": "image/png"
+  },
+  "/zoegent/brands/etsy.svg": {
+   "bytes": 725,
+   "sha256": "e39628be1762aa30011570b7cc168478275568d84f1c658cbacece11887b89f6",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/eventbrite.png": {
+   "bytes": 3055,
+   "sha256": "3a3b749068296082947a081308f1bb96867922b3118c32da460598c9164b7e8b",
+   "type": "image/png"
+  },
+  "/zoegent/brands/expedia.svg": {
+   "bytes": 697,
+   "sha256": "a83ff3e3aa86e6da776829e4457ef9abb077f2a2ebb4f7dd134d6f63651faa87",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/ezcater-app.png": {
+   "bytes": 34031,
+   "sha256": "9c09262bb4fea67a280d3dd2ee1f2ba7c41350de6553ca63548d2f26c9787731",
+   "type": "image/png"
+  },
+  "/zoegent/brands/factor-app.png": {
+   "bytes": 4124,
+   "sha256": "c1761a27b0d23236212bce1651d3670df425d25dcab7246070bee655c12b9f53",
+   "type": "image/png"
+  },
+  "/zoegent/brands/fandango.svg": {
+   "bytes": 519,
+   "sha256": "c4d9d905658c8dcc9de8ded115c2bf379ad115801058aed4f8883f0bce2c811a",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/flixbus-app.png": {
+   "bytes": 71465,
+   "sha256": "555ecc4c6979df1dd942647e3f4600627a0e5d434c72cf1652291739505426bd",
+   "type": "image/png"
+  },
+  "/zoegent/brands/freshdirect.png": {
+   "bytes": 12484,
+   "sha256": "19a89342e27b4b18229aebac27234a094907beffb0d0176c09103367e58c15f6",
+   "type": "image/png"
+  },
+  "/zoegent/brands/ftd.png": {
+   "bytes": 2277,
+   "sha256": "9c099d100f13bd2602b66484aa7e8bb79bc45985ced341ee506c3193278b101d",
+   "type": "image/png"
+  },
+  "/zoegent/brands/gamestop-app.png": {
+   "bytes": 30396,
+   "sha256": "42ceab0fd85dc12ba1c4eee5836aa555ab32006ad888642132776c977be85e0d",
+   "type": "image/png"
+  },
+  "/zoegent/brands/gap.png": {
+   "bytes": 43588,
+   "sha256": "8cad31fbe77a59f0364f59c93b950475da67bb45586dd01509549934104fabcf",
+   "type": "image/png"
+  },
+  "/zoegent/brands/goodrx-app.png": {
+   "bytes": 55720,
+   "sha256": "1f87aa42fbea717f143cb972deb0ba32c93f101416f6a8efa2c947f29c27b45a",
+   "type": "image/png"
+  },
+  "/zoegent/brands/gopuff.png": {
+   "bytes": 4124,
+   "sha256": "4e8c25d9806423ffb773fc05e10c087f9516c1f83112a04ad1a13b273e37a9a3",
+   "type": "image/png"
+  },
+  "/zoegent/brands/greenchef-app.png": {
+   "bytes": 57976,
+   "sha256": "7bc29fa48a23c998eef5b40c92d65fe96e68db258f407451b6211547c4360987",
+   "type": "image/png"
+  },
+  "/zoegent/brands/greyhound-app.png": {
+   "bytes": 155252,
+   "sha256": "0c318f35672b0b5d214c224431aaf4bbf34b229f5db54383d0c277f14f1d0fc8",
+   "type": "image/png"
+  },
+  "/zoegent/brands/grovecollaborative.svg": {
+   "bytes": 4365,
+   "sha256": "7ef71ea7d5c7cd064c4986f48c8189ce3d4937779d34559d6b209dad7f0ba65c",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/grubhub.svg": {
+   "bytes": 1508,
+   "sha256": "1dba2a1236c57a7f2d3d8997daa89a2bbafcb2ce6c7d9a6b36d4d1e0c068609c",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/heb.png": {
+   "bytes": 11572,
+   "sha256": "60f6dfacb2b2869a81ae390b1d456f7e094b8a6818ba068e2bef8bf3354a49f0",
+   "type": "image/png"
+  },
+  "/zoegent/brands/hellofresh.svg": {
+   "bytes": 1386,
+   "sha256": "7795323cccb66954fd2cca6131bc7c55b7a8ef0020e3168e6ddf8cb2495765f8",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/hertz-app.png": {
+   "bytes": 32547,
+   "sha256": "b31d68d60e4900c9c61ad0f1f4189a6cf14c28893341441ab941556107e4e782",
+   "type": "image/png"
+  },
+  "/zoegent/brands/hilton.svg": {
+   "bytes": 1302,
+   "sha256": "d979cc5da5e5af573f3b64049cd158190d000c2f104c5d83f79c4118b2cdfb5e",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/hm-app.png": {
+   "bytes": 91693,
+   "sha256": "aa1b040a07406306c9aa33da3231bbc48c3268e6f965a6d1df761d77fdde2f44",
+   "type": "image/png"
+  },
+  "/zoegent/brands/homechef.png": {
+   "bytes": 1706,
+   "sha256": "8a1f09f2b56fc89ba0752f3cdbe7faba25d9e4dbe0621e239ca99e0d4d482426",
+   "type": "image/png"
+  },
+  "/zoegent/brands/hotelscom.png": {
+   "bytes": 4880,
+   "sha256": "3c5e9a8fccef527a3cd63b7b754914c41105cd68791d619c3dc70c69f6bf989b",
+   "type": "image/png"
+  },
+  "/zoegent/brands/ikea.svg": {
+   "bytes": 1785,
+   "sha256": "3c87b16786036f20b7fd7fd40e94647576fb5ac9b78382836073aa6b66d7a4fd",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/instacart.svg": {
+   "bytes": 594,
+   "sha256": "2e731af892aad8e4cdb5a53fa658eb80176bb4c22485625deeaf55af14be9baf",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/jetblue.svg": {
+   "bytes": 1611,
+   "sha256": "def756bb194761de92a3b621420a93561cc56de9b9f494ef76a2d34201c5e43f",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/kayak.svg": {
+   "bytes": 247,
+   "sha256": "f130123cc5bc43e0bf02b46c6f1f49369bb0b86e6101115dafef3179b10d60e2",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/kohls-app.png": {
+   "bytes": 40909,
+   "sha256": "4a1bdc3037f6539da3f732d8913414f73100b1a990848ac3918adb4b807394ce",
+   "type": "image/png"
+  },
+  "/zoegent/brands/kroger-app.png": {
+   "bytes": 125068,
+   "sha256": "1fae854663294c85424d8e21d4f306172123fdcd3f3d361fa70daf4c6cc8abf8",
+   "type": "image/png"
+  },
+  "/zoegent/brands/lime.png": {
+   "bytes": 15128,
+   "sha256": "8430d7979876437ef7ada04d12bec58daa55a5148ada3ccd2cb4f0d170794322",
+   "type": "image/png"
+  },
+  "/zoegent/brands/lowes.png": {
+   "bytes": 66824,
+   "sha256": "3fc5eff7ebfefb6ccf96597d5f3d92b333c931d5eace0d43a8a6dd799c288363",
+   "type": "image/png"
+  },
+  "/zoegent/brands/lululemon-app.png": {
+   "bytes": 107606,
+   "sha256": "efd3f492b516cacee67c6918161117abd11e304805e7aacaf4f34935b116109a",
+   "type": "image/png"
+  },
+  "/zoegent/brands/lyft.svg": {
+   "bytes": 935,
+   "sha256": "5c700a0a8447613d0517f6671c4cfd10679ca4d32b1c6a67da0b62b2c87a945f",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/macys.svg": {
+   "bytes": 240,
+   "sha256": "54a2b246e89352dd38e09ba314468ad1f8172570ea6781b4d0f8b1b27287090c",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/marriott.svg": {
+   "bytes": 414,
+   "sha256": "b42c62c9e7658b557953aaaa22ee7433b0cc972c1ca75de7cd0fe3c1d75f6557",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/mcdonalds.svg": {
+   "bytes": 417,
+   "sha256": "a739770c5cf2b8606c326416be3647a9027cafb71889e88a598dbf020207b17e",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/michaels-app.png": {
+   "bytes": 137291,
+   "sha256": "6115d2a2d96e5641c93b5d9769bb4465bb1fc1cc2ceb22ec0cc0895d12163350",
+   "type": "image/png"
+  },
+  "/zoegent/brands/minted.png": {
+   "bytes": 40105,
+   "sha256": "edff8fb12d6b5ee7c7524a8c5c8aa01921940ebd6768c41297cc3d64c4921d08",
+   "type": "image/png"
+  },
+  "/zoegent/brands/misfitsmarket.png": {
+   "bytes": 15098,
+   "sha256": "51bf94370758b9adae18d59e0bb4d7ba4bc88c9e5a732a74baff88e748af034d",
+   "type": "image/png"
+  },
+  "/zoegent/brands/newegg.svg": {
+   "bytes": 5434,
+   "sha256": "9bba254f002088c3498286d0991dc8638c775344bba3d2f8a5f68fbec1b3b5a0",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/nike.svg": {
+   "bytes": 412,
+   "sha256": "345aca2d4bcb60014e70f8627599c67a1af6e99a46c38a7c686c2309d8097885",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/nordstrom-app.png": {
+   "bytes": 12598,
+   "sha256": "22c5d2196d51dd71e1a2390fdcf1585f066b132534b0b456f4b22ec52e8d7ef3",
+   "type": "image/png"
+  },
+  "/zoegent/brands/officedepot-app.png": {
+   "bytes": 102111,
+   "sha256": "bbe5afd60c1a4d6ca06d2121be0b3c30c10837cfa5d5d29acc6412f9805c2871",
+   "type": "image/png"
+  },
+  "/zoegent/brands/oldnavy.png": {
+   "bytes": 3371,
+   "sha256": "5e98e0cdccef67d8f8d3f5c0c7be0196c82e8d4b48e53c3859938bf2c8078ab7",
+   "type": "image/png"
+  },
+  "/zoegent/brands/opentable-app.png": {
+   "bytes": 50161,
+   "sha256": "71d047371a5b852703912e640978c10ddda8f08ccc6052aa08274f0e85bfa944",
+   "type": "image/png"
+  },
+  "/zoegent/brands/panerabread-app.png": {
+   "bytes": 164205,
+   "sha256": "ca57e1dcd6929c88e40793ca95ca57475d56ae0b917440a4cea5263fe455b4f4",
+   "type": "image/png"
+  },
+  "/zoegent/brands/papajohns-app.png": {
+   "bytes": 104832,
+   "sha256": "4d7f6a40ab083ab5b5ff6ed4eb2e90371d51e6f61114270fc260446961192023",
+   "type": "image/png"
+  },
+  "/zoegent/brands/parkwhiz-app.png": {
+   "bytes": 145457,
+   "sha256": "ce478022d09fc7798d111192ade74589d8b9768d4e3e072d4c8ba882d2f8041c",
+   "type": "image/png"
+  },
+  "/zoegent/brands/petco.png": {
+   "bytes": 7430,
+   "sha256": "1577ca3e5307214b1a9e4e9e92dae90d8205dfe84e5ef3f28f7236ac69c9a2f3",
+   "type": "image/png"
+  },
+  "/zoegent/brands/petsmart.png": {
+   "bytes": 100767,
+   "sha256": "9edd92b8e8b88b0e309025ffa045153a5922fc686ae54ea9f482dcb0b7095705",
+   "type": "image/png"
+  },
+  "/zoegent/brands/pizzahut.png": {
+   "bytes": 2785,
+   "sha256": "a0358228323bcb8acebb3071fbc408cf80a8a9642e08020b1e6dd8798cf7cdea",
+   "type": "image/png"
+  },
+  "/zoegent/brands/postmates.svg": {
+   "bytes": 2708,
+   "sha256": "c4faf19f1abc8fd05b4352bf271cb211fc59c6da74baace5bfa4715f1d6fa989",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/priceline.svg": {
+   "bytes": 854,
+   "sha256": "3c17e9f7507f5f5520d1a4a3fd0ce6ac415d79514171f91cb0df97921298dd45",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/publix.png": {
+   "bytes": 10363,
+   "sha256": "180d10622e9b33b3ef228ee6f316fec8fd0a81f7a86cfec67c8f2d3012f77ae0",
+   "type": "image/png"
+  },
+  "/zoegent/brands/rei.png": {
+   "bytes": 3352,
+   "sha256": "09f25e6182b64c7148b0afea92dc7a9a97bdd292c62bc56ee5c6d7bfe3ec0310",
+   "type": "image/png"
+  },
+  "/zoegent/brands/renttherunway.png": {
+   "bytes": 1900,
+   "sha256": "b9bd05c2a9d0cd7c9f0d12afbe35975ddfb4a72372e0440e8a5bbca22a518112",
+   "type": "image/png"
+  },
+  "/zoegent/brands/resy.png": {
+   "bytes": 6721,
+   "sha256": "3f258ae29f3d54ebe60eba9e042b2749dea0db9cc6bcc75e1fb0112720b42f6f",
+   "type": "image/png"
+  },
+  "/zoegent/brands/rover.png": {
+   "bytes": 6651,
+   "sha256": "78cdbaf3640cd203eda298b5ddf37e3b32e00fdf8b27f3c49373f3189f911b0a",
+   "type": "image/png"
+  },
+  "/zoegent/brands/safeway-app.png": {
+   "bytes": 57183,
+   "sha256": "083573ac3029991c102029e4a5f3fb5f9098e0e9adae4f896a292211d73bda2d",
+   "type": "image/png"
+  },
+  "/zoegent/brands/samsclub.svg": {
+   "bytes": 450,
+   "sha256": "e523c9019558f333fba761eddc7781dd34c0b86a44741507d2633eca83311d68",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/seamless.svg": {
+   "bytes": 972,
+   "sha256": "ba12787f19780e82de081febb679bc3679718264a9dc2a4ae79f5bda54b57673",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/seatgeek.svg": {
+   "bytes": 1831,
+   "sha256": "02f0882737bc5c9ec0e68a8f1afee18b42961b4692b8fa063a63c9a8fe2ab9b1",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/sephora-app.png": {
+   "bytes": 16882,
+   "sha256": "c75631a65bc98b68f9adad71fea6480ad809c849e82c61ee2466171ffe1b9e2a",
+   "type": "image/png"
+  },
+  "/zoegent/brands/shein-app.png": {
+   "bytes": 29742,
+   "sha256": "f55d0b1ddfcc5816d2612901a862214c44e2d6b986efc9e10271c454045ac853",
+   "type": "image/png"
+  },
+  "/zoegent/brands/shipt.png": {
+   "bytes": 7813,
+   "sha256": "c7cbc5ee2c561515207e61e56e8fed8683f19e0d0c3202238d020372dc0fabf6",
+   "type": "image/png"
+  },
+  "/zoegent/brands/shoprite-app.png": {
+   "bytes": 301638,
+   "sha256": "3a3810c2524a808cbcf3c5a55b9f1b2b25942deded50e77d2ad7efefae27772a",
+   "type": "image/png"
+  },
+  "/zoegent/brands/shutterfly-app.png": {
+   "bytes": 54434,
+   "sha256": "a1dcd58c5e7456fe89e33b2b4798a8a9970e8b89b7815ca93207bdda7eeda74b",
+   "type": "image/png"
+  },
+  "/zoegent/brands/southwestairlines.svg": {
+   "bytes": 625,
+   "sha256": "db00764c5d1986bc0b5dd725f4905a5e1f42cd490df567134822dbadbb073612",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/spothero-app.png": {
+   "bytes": 57841,
+   "sha256": "fe82845292121c957ed1c7bf3f8198e2afbfa5f37ae53a04a7c8757a65f67ff9",
+   "type": "image/png"
+  },
+  "/zoegent/brands/staples.png": {
+   "bytes": 1641,
+   "sha256": "86d7c79a098c4f2becc03194e21fa82e00febce24cbdef82bc6191a0c427a984",
+   "type": "image/png"
+  },
+  "/zoegent/brands/starbucks.svg": {
+   "bytes": 7723,
+   "sha256": "e8a397a07e93c0a4167c84707e4b6a825b3ec652cb6e7a0d463f3bdb95269a85",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/stopshop-app.png": {
+   "bytes": 74248,
+   "sha256": "b47f93beb786dfb440bb422d10c2da749c87a3e705d5e30e8c398fcbde940798",
+   "type": "image/png"
+  },
+  "/zoegent/brands/stubhub.svg": {
+   "bytes": 2457,
+   "sha256": "626c3868204d903ab2a1d3aac53f57df6fbea3749e81fee1e649a881591512ac",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/subway.png": {
+   "bytes": 63325,
+   "sha256": "fa2c9055048b4e780b81c2f5091bedd7d8ef636bab8e205430f8920a5989cf4b",
+   "type": "image/png"
+  },
+  "/zoegent/brands/sweetgreen.svg": {
+   "bytes": 1248,
+   "sha256": "d3e1f3aedf5d6fd1a74a70e98b4da329aabf1fa88f0081f27963646704414711",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/tacobell.svg": {
+   "bytes": 2259,
+   "sha256": "7146414dc860df2927f3e4ab1f1c1d06ede6b5549979197e97bc02e9d5dadc8b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/target.svg": {
+   "bytes": 472,
+   "sha256": "511fdc936522719f761d7042f88d20239b3077976c09afc426f0ba0f6a2c6fae",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/taskrabbit-app.png": {
+   "bytes": 121039,
+   "sha256": "2ee8f7ed58cc79b3cadf9093c377d0983134600275be6bcb5098dda8983bbf3c",
+   "type": "image/png"
+  },
+  "/zoegent/brands/temu-app.png": {
+   "bytes": 152919,
+   "sha256": "cb9892f796da3f64323676584afc5b079619922328939bfb74ee4de48645b7d5",
+   "type": "image/png"
+  },
+  "/zoegent/brands/thefarmersdog.png": {
+   "bytes": 35631,
+   "sha256": "a511d8e3820beda709133a131ef6cda5594cacbbfd74a8b781f6445b5059d861",
+   "type": "image/png"
+  },
+  "/zoegent/brands/thehomedepot-app.png": {
+   "bytes": 252264,
+   "sha256": "c0f52f11b8b416624133d896451fc672ff7e2868e808dab92944d8da08ff7d8f",
+   "type": "image/png"
+  },
+  "/zoegent/brands/thrivemarket.png": {
+   "bytes": 6861,
+   "sha256": "82964fad144b11fc86ed8cd5cc4eba6e7e964729a9ea829497f893c777247730",
+   "type": "image/png"
+  },
+  "/zoegent/brands/thumbtack.svg": {
+   "bytes": 388,
+   "sha256": "8aadf1df4a04c3f0abb483b23a2eca72e18e2c3ba28ecc3438db936aac5ffcc1",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/ticketmaster.svg": {
+   "bytes": 4452,
+   "sha256": "a61e37bdbeffc25e513b92f97e189efe42ec8791ebdbd50acdf3cf56f7bfabef",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/tjmaxx-app.png": {
+   "bytes": 60935,
+   "sha256": "ad4372433877faabc257971bf0d6a6e729a598c63c1f71bf2074945dead74f9a",
+   "type": "image/png"
+  },
+  "/zoegent/brands/tock.png": {
+   "bytes": 7193,
+   "sha256": "77976cb93644c5cede687b2eddb283b1ca89bc531a9c28df6e26f61c7a67d251",
+   "type": "image/png"
+  },
+  "/zoegent/brands/turo-app.png": {
+   "bytes": 35082,
+   "sha256": "f8dd4a35cd544f1e389a80d4412204c2ef0fe1729e28e25904f17eda55370258",
+   "type": "image/png"
+  },
+  "/zoegent/brands/uber.svg": {
+   "bytes": 948,
+   "sha256": "29eaa0ec30571c0694e7e42ab34816adb5955e414248c240b2b82dee3d8b75ca",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/ubereats.svg": {
+   "bytes": 2338,
+   "sha256": "b0e0cbe54184ebb7a714e110d4aaaa2d648a35e5671c995549703d0132749ca8",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/ultabeauty.png": {
+   "bytes": 27947,
+   "sha256": "3c57c91c86cdf4503cef7ea176d876d31a1d4a75526fcd1797b119e6b73c382e",
+   "type": "image/png"
+  },
+  "/zoegent/brands/united.png": {
+   "bytes": 95034,
+   "sha256": "c3d45c400bb2808bdd5011245aa01e0bc898674bdb9f01ce929850685aa7a9f3",
+   "type": "image/png"
+  },
+  "/zoegent/brands/vistaprint.png": {
+   "bytes": 2868,
+   "sha256": "ff7ed7d262157c4e2f2d911b703c03c59a452ca7091873487a7c0aeb0eae04c3",
+   "type": "image/png"
+  },
+  "/zoegent/brands/vrbo.png": {
+   "bytes": 14007,
+   "sha256": "e1b0d479e67d1f54f00a7030f9f8c359a7c6d4eb98a0a493669a262c82f64611",
+   "type": "image/png"
+  },
+  "/zoegent/brands/wag-app.png": {
+   "bytes": 66562,
+   "sha256": "6f738114e5c487a322b9a7cb5d93752123bcd5df2ef17eb10a6fb2e84f2b824d",
+   "type": "image/png"
+  },
+  "/zoegent/brands/walgreens-app.png": {
+   "bytes": 102445,
+   "sha256": "9c8d842426b3664ddb57a372dc2a3e83f89fbb6de783bf07b3e04fa6de190e49",
+   "type": "image/png"
+  },
+  "/zoegent/brands/walmart-app.png": {
+   "bytes": 88650,
+   "sha256": "8c50d3c7555e731475066939f6e69ace25825d2fdcdf9aa6ac90d6f0d2f3c183",
+   "type": "image/png"
+  },
+  "/zoegent/brands/warbyparker-app.png": {
+   "bytes": 46511,
+   "sha256": "1c750cd7646115ce4cfeb1ed5728fa639720950ecbda829a881d5e0a475c3f18",
+   "type": "image/png"
+  },
+  "/zoegent/brands/wayfair.png": {
+   "bytes": 2298,
+   "sha256": "22edb9d49884a4619227cdae32d26cc8404e289ebc55156f3ad82eb63dc20d55",
+   "type": "image/png"
+  },
+  "/zoegent/brands/waymo.png": {
+   "bytes": 10059,
+   "sha256": "ace323fb7dd8fa3344da84ca6c0a7c44085d98273440ee964f303e567ccf4102",
+   "type": "image/png"
+  },
+  "/zoegent/brands/weee-app.png": {
+   "bytes": 133883,
+   "sha256": "e8c32df0f144a10f67e6e55993a0c177975ab10bf3243e4fa242caf5a684e608",
+   "type": "image/png"
+  },
+  "/zoegent/brands/wegmans.svg": {
+   "bytes": 11377,
+   "sha256": "b0fdec41204c582f34a0e110b60677292067c8ea013d4d8c81861520e284f06b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/wendys.svg": {
+   "bytes": 1178,
+   "sha256": "561e2a85803d4bfab39833617146708ffcc475fea001eab3b3a107adb08d41b3",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/wholefoodsmarket-app.png": {
+   "bytes": 112096,
+   "sha256": "365cbbdd706c90e79145300c10ef0bba164a07c8d2cfe88872c2234144f4312e",
+   "type": "image/png"
+  },
+  "/zoegent/brands/williamssonoma.png": {
+   "bytes": 776,
+   "sha256": "bf49c98a255eb1eb09a41c181062847fe41b4fcf735b835f246d9f5a7333919e",
+   "type": "image/png"
+  },
+  "/zoegent/brands/wingstop-app.png": {
+   "bytes": 226643,
+   "sha256": "ddbc11305de83cb10c12aeb1313f91952a4cbf6bf5cbebce5356e5837f8b16a7",
+   "type": "image/png"
+  },
+  "/zoegent/brands/zara.svg": {
+   "bytes": 1202,
+   "sha256": "6e56a1aa79b33442365dab2e5671107241c4f1c07c6f5a4f44857237a81d9de4",
+   "type": "image/svg+xml"
+  },
+  "/zoegent/brands/zipcar-app.png": {
+   "bytes": 64755,
+   "sha256": "b40cc59fdcae3000c1ef2cfd6bd969f70ccba3ad889896b72b0790de154d4889",
+   "type": "image/png"
+  }
+ },
+ "site": "https://zoegent.com"
+}
