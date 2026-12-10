@@ -3,33 +3,155 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "X-XSS-Protection", "value": "1; mode=block" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(self), geolocation=()" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(self), geolocation=()"
+        }
       ]
     },
-    { "source": "/", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] },
-    { "source": "/zoegent-assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
-    { "source": "/zoegent/brands/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] },
-    { "source": "/zoegent-phone-pilot.html", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },
-    { "source": "/oauth/callback", "headers": [{ "key": "Cache-Control", "value": "no-store" }, { "key": "Referrer-Policy", "value": "no-referrer" }] }
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/zoegent-assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/zoegent/brands/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/zoegent-phone-pilot.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/oauth/callback",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
   ],
   "redirects": [
-    { "source": "/zoegent", "destination": "/", "statusCode": 307 },
-    { "source": "/zoegent/", "destination": "/", "statusCode": 307 },
-    { "source": "/privacy/", "destination": "/privacy", "statusCode": 308 },
-    { "source": "/terms/", "destination": "/terms", "statusCode": 308 },
-    { "source": "/oauth/callback", "destination": "https://backend.composio.dev/api/v3/toolkits/auth/callback", "statusCode": 302 }
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.zoegent\\.com"
+        }
+      ],
+      "destination": "https://zoegent.com/",
+      "statusCode": 308
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.zoegent\\.com"
+        }
+      ],
+      "destination": "https://zoegent.com/:path*",
+      "statusCode": 308
+    },
+    {
+      "source": "/zoegent",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/zoegent/",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy",
+      "statusCode": 308
+    },
+    {
+      "source": "/terms/",
+      "destination": "/terms",
+      "statusCode": 308
+    },
+    {
+      "source": "/oauth/callback",
+      "destination": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+      "statusCode": 302
+    }
   ],
   "rewrites": [
-    { "source": "/", "destination": "/zoegent-live.html" },
-    { "source": "/privacy", "destination": "/zoegent-privacy.html" },
-    { "source": "/terms", "destination": "/zoegent-terms.html" },
-    { "source": "/api/zoegent/:path*", "destination": "https://api.orchestree.ai/api/zoegent/:path*" },
-    { "source": "/:path*", "destination": "https://orchestree.ai/:path*" }
+    {
+      "source": "/",
+      "destination": "/zoegent-live.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/zoegent-privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/zoegent-terms.html"
+    },
+    {
+      "source": "/api/zoegent/:path*",
+      "destination": "https://api.orchestree.ai/api/zoegent/:path*"
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://orchestree.ai/:path*"
+    }
   ]
 }

@@ -9,6 +9,7 @@ The files zoegent.com serves, deployed by Crowland. Replaces the `zoegent` Verce
   - `/` is the Zoegent page; `/privacy` and `/terms` are the legal pages; `/zoegent` goes to `/`.
   - `/api/zoegent/*` is passed to `https://api.orchestree.ai`.
   - Anything else not in `public/` (sign-in return pages, other `/api/*`, `/zoegent/call`, …) is passed to `https://orchestree.ai`, exactly as the Vercel project did.
+  - `www.zoegent.com` redirects to `https://zoegent.com` (308, path and query kept).
   - `/oauth/callback` sends the browser on to Composio's callback with the query (was `middleware.js`).
   - The security headers match what the Vercel site sent.
 
