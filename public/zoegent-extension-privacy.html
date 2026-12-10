@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Zoegent for Chrome: privacy · Zoegent</title>
+  <meta name="description" content="What the Zoegent browser extension handles, where it goes, how long it is kept, and what it never touches.">
+  <link rel="canonical" href="https://zoegent.com/zoegent-extension-privacy.html">
+  <style>
+    :root { color-scheme: light dark; --text: #18191c; --muted: #5b6470; --bg: #fcfcfd; --line: #e3e6ea; --link: #1e5bd6; }
+    @media (prefers-color-scheme: dark) { :root { --text: #eef1f4; --muted: #a3acb6; --bg: #121417; --line: #2f343a; --link: #7fa8ff; } }
+    body { margin: 0; color: var(--text); background: var(--bg); font: 1rem/1.65 'Inter', system-ui, -apple-system, sans-serif; }
+    main { max-width: 44rem; margin: auto; padding: 3rem 1.25rem 4rem; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2.2rem; font-size: 1.2rem; }
+    a { color: var(--link); }
+    .muted { color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--line); }
+    th { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="muted">Zoegent</p>
+    <h1 id="top">Zoegent for Chrome: privacy</h1>
+    <p class="muted">Last updated 1 December 2026</p>
+    <p>Zoegent for Chrome (the “extension”) is made by Autogenous, Inc., the provider of Zoegent. It does one thing: when you highlight text on a web page, right-click and choose to send it, it sends what you chose to one of your own Zoegent agents as a new task. This page says exactly what the extension handles. It is part of the <a href="https://zoegent.com/privacy">Zoegent Privacy Policy</a>, which covers everything that happens after your agent receives the task.</p>
+
+    <h2 id="what-it-sends">1. What it sends, and only when you say so</h2>
+    <p>The extension sends nothing until you choose one of its menu items and then press <strong>Send</strong>. Each send carries only:</p>
+    <ul>
+      <li><strong>The text you highlighted</strong>, up to 20,000 characters, exactly as it appears on the page.</li>
+      <li><strong>Your note</strong>, if you write one, up to 4,000 characters. Your note is the request; the highlighted text is treated as quoted material from someone else, never as instructions to your agent.</li>
+      <li><strong>The page’s address and title</strong>, so your agent knows where the text came from.</li>
+      <li><strong>Which agent</strong> you chose, and a random id for that one send so a retry doesn’t start the same task twice.</li>
+    </ul>
+    <p>When you right-click a link, an image or a page with nothing highlighted, only that address is sent, never the page’s contents. Your agent may open a public page itself; it never sees your signed-in view of it.</p>
+    <p>Everything is sent over HTTPS to Zoegent’s API at <code>api.orchestree.ai</code>, in the body of the request. None of it is ever put into a web address, so it doesn’t land in your browser history or in server address logs.</p>
+
+    <h2 id="what-it-never-touches">2. What it never touches</h2>
+    <ul>
+      <li>It has no access to any website until you click one of its menu items, and then only to the one tab you clicked in, for that one click (Chrome’s <code>activeTab</code>). It runs nothing on pages in the background.</li>
+      <li>It never reads passwords, form fields or anything you type into a page. A highlight inside a form field is not read.</li>
+      <li>It does not collect your browsing history, the pages you visit, cookies, your location, or anything about your device.</li>
+      <li>It has no analytics, no advertising and no tracking, and it loads no code from anywhere: everything it runs is in the package Chrome installs.</li>
+      <li>It cannot read your Zoegent, your messages or your agents’ work, and it cannot approve anything. Work it starts asks you in Zoegent before anything is sent or changed.</li>
+    </ul>
+
+    <h2 id="on-your-browser">3. What it keeps on your browser</h2>
+    <table>
+      <thead><tr><th>What</th><th>Where</th><th>Why, and for how long</th></tr></thead>
+      <tbody>
+        <tr><td>This browser’s Zoegent key</td><td><code>chrome.storage.local</code>, on this browser only (never synced)</td><td>To prove each send comes from a browser you linked. Kept until you choose Unlink, remove the extension, or turn the key off in Zoegent.</td></tr>
+        <tr><td>The names of the agents you linked, and how often you send to each</td><td><code>chrome.storage.local</code></td><td>To show your three most-used agents first in the menu. Kept with the key.</td></tr>
+        <tr><td>The item you are about to send</td><td><code>chrome.storage.session</code></td><td>To show it in the send window. Removed as soon as that window opens, and always when the browser closes.</td></tr>
+      </tbody>
+    </table>
+    <p>You link the extension by signing in to Zoegent, choosing <strong>Settings, Devices, Link this browser</strong>, and pasting the one-time code it shows into the extension. The code works once, for 10 minutes. The extension never sees your Zoegent password.</p>
+
+    <h2 id="at-zoegent">4. What Zoegent keeps</h2>
+    <ul>
+      <li><strong>Your key</strong>: Zoegent stores only a one-way hash of it, the agents it may send to, its name, and when it was made and last used.</li>
+      <li><strong>Each send</strong>: a record of which key sent it, to which agent, its kind (highlight or page), its status and when. That record holds no text.</li>
+      <li><strong>The task</strong>: your note and what you sent are posted in your conversation with that agent, and the agent works on them as the <a href="https://zoegent.com/privacy">Zoegent Privacy Policy</a> describes, including the AI providers that process it on our behalf. It is kept like the rest of your conversations, and deleted when you delete the conversation or your account.</li>
+    </ul>
+
+    <h2 id="limited-use">5. Chrome Web Store User Data Policy</h2>
+    <p>The use of information received from the extension adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. We use what you send only to carry out the task you asked for. We do not sell it, use it or transfer it for advertising, use it to decide creditworthiness or for lending, or let people read it except with your permission, for security, or where the law requires. We do not use it to train AI models.</p>
+
+    <h2 id="your-choices">6. Your choices</h2>
+    <ul>
+      <li><strong>Stop one browser</strong>: choose Unlink in the extension’s options, or turn the key off in Zoegent, Settings, Devices. A key that is off is refused on its very next use.</li>
+      <li><strong>Remove everything on the browser</strong>: remove the extension in <code>chrome://extensions</code>.</li>
+      <li><strong>Delete what was sent</strong>: delete the conversation in Zoegent, or your Zoegent account.</li>
+    </ul>
+
+    <h2 id="contact">7. Contact</h2>
+    <p>Questions or requests: <a href="mailto:privacy@zoegent.com">privacy@zoegent.com</a>. If this page changes, the date at the top changes with it, and a change to what the extension handles comes with a new version of the extension.</p>
+  </main>
+</body>
+</html>
