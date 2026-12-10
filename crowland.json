@@ -1,0 +1,14 @@
+{
+  "redirectHeaders": [
+    {
+      "source": "/oauth/callback",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store" },
+        { "key": "Referrer-Policy", "value": "no-referrer" }
+      ]
+    }
+  ],
+  "htmlHead": [
+    { "source": "/:path*", "html": "<script src=\"/zoegent-host-bridge.js\"></script>" }
+  ]
+}
