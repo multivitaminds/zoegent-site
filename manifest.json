@@ -1,10 +1,15 @@
 {
- "copied": "2026-12-10",
+ "copied": "2026-12-12",
  "files": {
   "/": {
-   "bytes": 2837,
+   "bytes": 2853,
    "saved_as": "zoegent-live.html",
-   "sha256": "40f0ff98454930992809c23e4d5e33e8061a7f0db34342c23a8af3e68adc0b98"
+   "sha256": "4bbe914461e0578b91041289e0d17d06cf0c3013c89535659b441f554bce7e37"
+  },
+  "/zoegent-assets/zoegent-red-7db5232b6d647e2c.js": {
+   "bytes": 8371360,
+   "sha256": "7db5232b6d647e2c48d70eb858a2882923348ff7acbd75e9dd4fc76740391306",
+   "type": "application/javascript; charset=utf-8"
   },
   "/zoegent-assets/zoegent-red-B8X_vxCz.js": {
    "bytes": 8337284,
@@ -19,6 +24,11 @@
   "/zoegent-assets/zoegent-red-style-DwCwaE_e.css": {
    "bytes": 1187898,
    "sha256": "ccf891306d62daae9b42ca9fbc97b8c60b96e3dd6e5b44e1d07a3b4102f291a6",
+   "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-style-cc74a7f288f03b0a.css": {
+   "bytes": 1198421,
+   "sha256": "cc74a7f288f03b0a1b0585909dc907f17e7b02fe011c4dc27969e70587fb1e6a",
    "type": "text/css; charset=utf-8"
   },
   "/zoegent-assets/zoegent-red-zoegent-app-icon-BKMf5ZLF.png": {
