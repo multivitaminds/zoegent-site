@@ -1,16 +1,18 @@
 # zoegent.com
 
-The files zoegent.com serves, deployed by Crowland. Replaces the `zoegent` Vercel project (`infrastructure/zoegent-domain/` in Orchestree).
+Crowland publishes the Zoegent workspace from this repository. The separate Zoegent deployment still redirects the two .ai domains. The shared host handles sign-in returns and other requests outside this site.
 
 - `public/` is the site, served as is: no install, no build step.
-  - `zoegent-live.html`, `zoegent-assets/*` and `zoegent/brands/*`: the Zoegent page, copied byte for byte from the live site on 2026-12-10 (`manifest.json` lists each file's sha256).
+  - `zoegent-live.html`, `zoegent-assets/*` and `zoegent/brands/*`: the Zoegent app and its assets. Keep old hashed bundles available for existing sessions. The release manifest records file sizes and SHA-256 digests.
   - `zoegent-privacy.html`, `zoegent-terms.html`, `zoegent-legal.css`, `zoegent-sms-pilot-*.html`: Zoegent's own legal pages, as live.
   - `zoegent-host-bridge.js`: keeps sign-in on zoegent.com returning to Zoegent (see `crowland.json`).
   - `zoegent-extension-privacy.html`: the privacy page the Zoegent for Chrome listing links to.
 - `vercel.json` is the routing, in the format Crowland imports:
   - `/` is the Zoegent page; `/privacy` and `/terms` are the legal pages; `/zoegent` goes to `/`.
   - `/api/zoegent/*` is passed to `https://api.orchestree.ai`.
-  - Anything else not in `public/` (sign-in return pages, other `/api/*`, `/zoegent/call`, …) is passed to `https://orchestree.ai`, exactly as the Vercel project did.
+  - The Orders links and the phone pilot load the current Zoegent app under their original paths. The phone pilot keeps its existing indexing restrictions. This routing change does not activate phone service.
+  - The team-call page uses `zoegent-call.html`, its own JS and CSS, and the existing sign-in bridge. The mobile voice engine is separate and still opens the shared origin.
+  - Other requests, including sign-in returns and other `/api/*` paths, still pass through to `https://orchestree.ai`.
   - `www.zoegent.com` redirects to `https://zoegent.com` (308, path and query kept).
   - `/oauth/callback` sends the browser on to Composio's callback with the query exactly as received (was `middleware.js`).
   - The security headers match what the Vercel site sent.
@@ -21,4 +23,8 @@ The files zoegent.com serves, deployed by Crowland. Replaces the `zoegent` Verce
 
 ## Releasing a new Zoegent page
 
-Build it in Orchestree (`pnpm --filter web build:zoegent`), replace `zoegent-live.html` and `zoegent-assets/` with the new output, push to `main`. Crowland deploys the push. No GitHub Actions and no Vercel.
+Build the web app from the reviewed Zoegent source. Add new hashed bundles to `public/zoegent-assets/`, update the entry file, and refresh the manifest from the emitted files. Preserve the call assets, legal pages, and both routing files. Confirm the previous main commit still matches production and verify the release locks in the source project before publishing.
+
+A push to main triggers Crowland. Check the public homepage, every new script and stylesheet, both forms of the Orders and call links, the phone pilot, and both sign-in callback routes. Confirm the expected content type and file digest because a missing asset can return a successful HTML response from the shared fallback.
+
+To undo a release, revert only its commit on top of the latest main after checking for later changes. Verify Crowland serves the previous entry file and matching assets. Preserve concurrent releases and the existing redirects.

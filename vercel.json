@@ -150,6 +150,26 @@
       "destination": "https://api.orchestree.ai/api/zoegent/:path*"
     },
     {
+      "source": "/zoegent/orders",
+      "destination": "/zoegent-live.html"
+    },
+    {
+      "source": "/zoegent/orders/",
+      "destination": "/zoegent-live.html"
+    },
+    {
+      "source": "/zoegent/call",
+      "destination": "/zoegent-call.html"
+    },
+    {
+      "source": "/zoegent/call/",
+      "destination": "/zoegent-call.html"
+    },
+    {
+      "source": "/zoegent-phone-pilot.html",
+      "destination": "/zoegent-live.html"
+    },
+    {
       "source": "/:path*",
       "destination": "https://orchestree.ai/:path*"
     }

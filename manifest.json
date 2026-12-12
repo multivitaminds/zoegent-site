@@ -61,6 +61,31 @@
    "sha256": "377f9b6b41b933968a90fcfeb537ad4cbffa805cf697779266c9eed2af5db268",
    "type": "image/png"
   },
+  "/zoegent-call-assets/zoegent-call-B9VbvUmH.css": {
+   "bytes": 7081,
+   "sha256": "773d4eaf81ef7b93c8f9e8345830ceff23cc3ec817bae48706880c14c38858f3",
+   "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-call-assets/zoegent-call-ChGGxXth.js": {
+   "bytes": 472321,
+   "sha256": "92924d8f1d150995fabac174d6e7d7913f300f0af11a718e82c19847e4997ea4",
+   "type": "application/javascript; charset=utf-8"
+  },
+  "/zoegent-call.html": {
+   "bytes": 455,
+   "sha256": "4176b52c226491dc1c030f848a4eff85d04c38ebaedc93d0f667e83b2dbce22e",
+   "type": "text/html; charset=utf-8"
+  },
+  "/zoegent-pilot-assets/zoegent-red-zoegent-app-icon-hg3VBkyv.png": {
+   "bytes": 3070,
+   "sha256": "58e36dbcd174fb63ad5d36b255c52cf0880489c944401e4d869411cfd8616ffb",
+   "type": "image/png"
+  },
+  "/zoegent-sms-pilot-opt-in.png": {
+   "bytes": 234082,
+   "sha256": "b18c42eacd4d3d88b61fdf4d848bc41dec687394de8e8c7ffa2f14a20daab3ca",
+   "type": "image/png"
+  },
   "/zoegent/brands/1800contacts.svg": {
    "bytes": 2168,
    "sha256": "deafe363eecf57a116d44165ae47d80c6a4561b81019b632a11929258ee57b76",
