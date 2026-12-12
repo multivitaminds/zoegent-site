@@ -2,11 +2,16 @@
  "copied": "2026-12-12",
  "files": {
   "/": {
-   "bytes": 2853,
+   "bytes": 2861,
    "saved_as": "zoegent-live.html",
-   "sha256": "ae1c0607aef1144a4b648812e9f25e6e161a185a65a570d3b216a7a5d58797c6"
+   "sha256": "64ffd4bc1153905236c6b2e90700437a967daddf112d5c86172a203423bfbb55"
   },
   "/zoegent-assets/zoegent-red-3ea1d158c281237a.js": {
+   "bytes": 8382599,
+   "sha256": "3ea1d158c281237a84642f1a851edd0b7f865891c6e6632e622517644b6f7182",
+   "type": "application/javascript; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-3ea1d158c281237a84642f1a.js": {
    "bytes": 8382599,
    "sha256": "3ea1d158c281237a84642f1a851edd0b7f865891c6e6632e622517644b6f7182",
    "type": "application/javascript; charset=utf-8"
