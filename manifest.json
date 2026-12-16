@@ -4,7 +4,7 @@
   "/": {
    "bytes": 3019,
    "saved_as": "zoegent-live.html",
-   "sha256": "7cca994a2328dae4fa6607117b631705c007c778b107b2a361a73e2a53f20d28"
+   "sha256": "a4c760534e4674c3fa231a2f4a4f1ab69ca797f932b906179254de2c2f0fc5ca"
   },
   "/zoegent-assets/hey-zoe-15838beb6ca77d3d.css": {
    "bytes": 8428,
@@ -20,6 +20,11 @@
    "bytes": 32109,
    "sha256": "57c895f63c88ff5f9ef6794c7cb130d78a98b3451cad7b1f7b3693369fcda7f3",
    "type": "audio/mpeg"
+  },
+  "/zoegent-assets/hey-zoe-fd8f638b3b055b7d.js": {
+   "bytes": 36893,
+   "sha256": "fd8f638b3b055b7d23dadf3a108ff2b20d3b18ff5f5b8c5f95d3998afdc77d18",
+   "type": "application/javascript; charset=utf-8"
   },
   "/zoegent-assets/hey-zoe-gentle-6a9af6866943b2de.mp3": {
    "bytes": 31341,
