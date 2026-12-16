@@ -2,9 +2,9 @@
  "copied": "2026-12-12",
  "files": {
   "/": {
-   "bytes": 3019,
+   "bytes": 2995,
    "saved_as": "zoegent-live.html",
-   "sha256": "a4c760534e4674c3fa231a2f4a4f1ab69ca797f932b906179254de2c2f0fc5ca"
+   "sha256": "3ddf8e50c594a2ee2ec08015f6e52a41872f124ad7b05bf8e15ecd90bf313e3c"
   },
   "/zoegent-assets/hey-zoe-15838beb6ca77d3d.css": {
    "bytes": 8428,
@@ -56,6 +56,16 @@
    "sha256": "076ce6974a349d76276702c2af9c7a84b8eaa142c322ff4942fa5e8105670022",
    "type": "application/javascript; charset=utf-8"
   },
+  "/zoegent-assets/zoegent-red-1800contacts-CT9zTVFm.svg": {
+   "bytes": 2168,
+   "sha256": "deafe363eecf57a116d44165ae47d80c6a4561b81019b632a11929258ee57b76",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-1800flowers-DxwLSaDC.png": {
+   "bytes": 3190,
+   "sha256": "d17e3623379369d180f7d8e44dec7ee094bef9cefac4a999bd4e3fb2fe6d6024",
+   "type": "image/png"
+  },
   "/zoegent-assets/zoegent-red-3ea1d158c281237a.js": {
    "bytes": 8382599,
    "sha256": "3ea1d158c281237a84642f1a851edd0b7f865891c6e6632e622517644b6f7182",
@@ -81,14 +91,594 @@
    "sha256": "7101f845477e026ea31fcf93fe970010bd6eabf572d1853b610fcef224a1090a",
    "type": "application/javascript; charset=utf-8"
   },
+  "/zoegent-assets/zoegent-red-DGjErnvS.js": {
+   "bytes": 8439185,
+   "sha256": "6ddd00f4807c3630f69640d6dec634797fe545285a558435ccb06a02aea555bf",
+   "type": "application/javascript; charset=utf-8"
+  },
   "/zoegent-assets/zoegent-red-UA-Bhoocf7p.svg": {
    "bytes": 11486,
    "sha256": "562a0e57e1e7bcca8f66567d785e16d7d3dccb13b7157b5bafc1332f90ab30e1",
    "type": "image/svg+xml"
   },
+  "/zoegent-assets/zoegent-red-adidas-CB1Cphc-.svg": {
+   "bytes": 259,
+   "sha256": "a5ac53901c3c426c0e8d2a2d7b9af30bfd348ad6b67365fb2010ba35e44fa81f",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-airbnb-BtEz9Cn8.svg": {
+   "bytes": 1378,
+   "sha256": "730875628a7f14b9682469d0a1da3a66397029c3e46b43540e3d3de5af11b2dd",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-albertsons-app-CNvf3jYN.png": {
+   "bytes": 66520,
+   "sha256": "09571e68976db0de18405eecf39dee5a6ea65efbaffcd5ec1a396e820cca6a50",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-aldi-app-CeY6jJce.png": {
+   "bytes": 141671,
+   "sha256": "ddbf7adbad9819ba2707c062670897a362e50f866ce3565fc43cc2cd9a3c02b8",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-aliexpress-DeQh0NZ6.svg": {
+   "bytes": 2394,
+   "sha256": "bd72cc33dd649995bf8af877c41e2f604c4e808ead386c14d14ec47a44981b0f",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-amazon-Cjq3mODJ.webp": {
+   "bytes": 6640,
+   "sha256": "9c56b39ab56e9c22d9aa4edbaa0017907425496ff9f7a66be178ea352739367c",
+   "type": "image/webp"
+  },
+  "/zoegent-assets/zoegent-red-amazon-app-Bt71KG2O.png": {
+   "bytes": 77738,
+   "sha256": "3acc3f52c6d30fe1931b77667409a741ac3f1c0a2eb9407d1f9a55a793235b51",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-amazonfresh-5feQiP1c.png": {
+   "bytes": 626,
+   "sha256": "16e0cf788f38cc23c8bff63d2e6dd2db47ec703aee5de597022278d1804e0976",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-amazonpharmacy-F1sZf42H.png": {
+   "bytes": 1664,
+   "sha256": "a9d563950552312d477ff490cd76b857d6c7308196453197f8df259f9694fc29",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-amctheatres-CXx28ga5.png": {
+   "bytes": 30137,
+   "sha256": "be4b8b3b2487d8b7105b2d5220d0c47370dd6c66635030da5891887605ccc41c",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-americanairlines-D0wgKV5Q.svg": {
+   "bytes": 609,
+   "sha256": "9839b129a9b88545483aa6fe8046f4010bfb83b12fe8fa135162a8e123ca6428",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-amtrak-app-CxHGA9bU.png": {
+   "bytes": 46673,
+   "sha256": "35e84cb0f232318b720b7d4ef29bb014f3fe66d00caadd043a30d521f5ffe5b1",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-angi-BXyEUdGj.png": {
+   "bytes": 27245,
+   "sha256": "9a4b9bba58dfdb73f40077f88e5e6b69272483a89dd8987b580623db7a37e970",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-applestore-app-LT18rVv3.png": {
+   "bytes": 117077,
+   "sha256": "f4273c4f8150bedbc99414cf262481fa782572649675093d96e4bb988070d87b",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-barkbox-CMVf__WP.png": {
+   "bytes": 14400,
+   "sha256": "3eb0dbfd8b6f12d7a136d5307d5292508fe5c5e667581b0a6ff0a6e9f8f82d39",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-bathbodyworks-D3UyihGr.png": {
+   "bytes": 925,
+   "sha256": "1a3fe49406d3f406f401006c82065afc7e2fcbaafae189b694a0b56669253c48",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-bestbuy-app-T0hdbIWE.png": {
+   "bytes": 105467,
+   "sha256": "f25f21c91a114746a5119367b03af4db25a8fcfdd83f8ebf090c459cbf308bed",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-bhphoto-app-DTzNMhmG.png": {
+   "bytes": 44691,
+   "sha256": "48a0019b8a3815051738241c34756955ccaf434e7d100596d889f9620c9a0719",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-blueapron-E7nClk7B.png": {
+   "bytes": 4543,
+   "sha256": "185f023f26c1b3150e802dfa4c4e7f904e45a9a9231c97a58188691bbb808b60",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-bookingcom-pa79pZiV.svg": {
+   "bytes": 690,
+   "sha256": "35c25687b5d0a177910668f790b66ba0cb82dfdc245e0951de8e10bff914a1bb",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-capsule-D5_aibB2.png": {
+   "bytes": 3258,
+   "sha256": "0e32dad2512e4466c4552a7605344f01e4ae25217328b322dae7f3f08039fe37",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-caviar-app-9GE1YHgs.png": {
+   "bytes": 67786,
+   "sha256": "946804fe8536d8327146352f3ff2a870db836b19d615546c2783cfe92b6f1985",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-chewy-l-4_jwot.png": {
+   "bytes": 16660,
+   "sha256": "6f031fe9bceb8a769638f516294e30262c6ddfda2375df0e9f55b82c78b45443",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-chickfila-app-B9wsQYxs.png": {
+   "bytes": 196286,
+   "sha256": "a88e0df2c539e7c39c41e3845cfa15cd6be7c08d32fb48c1486bbced82bb9458",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-chipotle-app-Cr8XzqV0.png": {
+   "bytes": 161113,
+   "sha256": "226a0602d49d6d4ec8098e5c6443e1c4c34db2e21044ade68f6c49882f1147fe",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-costco-BGmM7Ya3.svg": {
+   "bytes": 756,
+   "sha256": "ed44bf117f977bcaa09ceac515ad5a019889441adda17bed9c760f4c6930ad7e",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-cratebarrel-DrYo4sLM.png": {
+   "bytes": 6264,
+   "sha256": "3307e002391878cbca4a227a6a2cc251d57285ab6a50351f34ed92362ee651b6",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-curb-app-CYbd88oR.png": {
+   "bytes": 47418,
+   "sha256": "b3ac6b830c0cb77c2f6df42ed1da202824a0ac77e0eec16b4af4c6a08d50c9a1",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-cvs-app-C1tAXtzx.png": {
+   "bytes": 78767,
+   "sha256": "bcca5e9e111a33ba74ebe5182ffc23cd6777388283bf7668e8673fc5e915e28e",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-delta-DARcP3Bu.svg": {
+   "bytes": 997,
+   "sha256": "16514a6067c6e01d756068e6860d2b61c01daef32fc78da39b2f276ec50b0bb5",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-dickssportinggoods-CAG01UvE.png": {
+   "bytes": 54633,
+   "sha256": "ae0d61d0e1f3e9e932c0534a5d60b710f093d6dd800d0901793dea49532cb661",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-dollargeneral-app-CClOJRaX.png": {
+   "bytes": 50146,
+   "sha256": "70299486d4db7d0017358f4ce384c7b04269164627e6b853bc04a0695c5cddce",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-dollarshaveclub-BB4IXPao.png": {
+   "bytes": 36955,
+   "sha256": "3b4c3354d83a813203366abe82069b8e58901e3161eea358df8c44a29dac106e",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-dominos-app-qLHM-jch.png": {
+   "bytes": 169631,
+   "sha256": "48c44276978285967cc61d952b21d07d63a83ca0f96cadda7e7899062853c231",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-doordash-RI8Bptvz.svg": {
+   "bytes": 371,
+   "sha256": "e20dcdb67abbdbdebf0506e05fefce874b5b9bbdf1e37fd4f7437241d86fe524",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-dunkin-BgMqrH2p.svg": {
+   "bytes": 1831,
+   "sha256": "9bf7ded0c3a640e1259d832961886ced56a611e5ae1276466911bb1e9a491138",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-ebay-QPHjMG1Z.svg": {
+   "bytes": 1283,
+   "sha256": "4f7e56c62a82e464de70b405e09eb7bc9d5c2036aef069acfcfae9f3efcf53fa",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-ediblearrangements-DA8Uyi-7.png": {
+   "bytes": 12760,
+   "sha256": "61cbaaaa752a4a13f6b836398ff83b6f4f4ede2ad5ce17089df0722edecbcfd1",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-enterprise-app-CoA60BV-.png": {
+   "bytes": 74729,
+   "sha256": "d026d7b195a6f17f4083c3464c04b1fddcb75dfd92563934ba5aeeb29f63652c",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-etsy-D6PhzKHw.svg": {
+   "bytes": 725,
+   "sha256": "e39628be1762aa30011570b7cc168478275568d84f1c658cbacece11887b89f6",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-eventbrite-DBTLvCbZ.png": {
+   "bytes": 3055,
+   "sha256": "3a3b749068296082947a081308f1bb96867922b3118c32da460598c9164b7e8b",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-expedia-GQY4gS1j.svg": {
+   "bytes": 697,
+   "sha256": "a83ff3e3aa86e6da776829e4457ef9abb077f2a2ebb4f7dd134d6f63651faa87",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-ezcater-app-Bs635Wqt.png": {
+   "bytes": 34031,
+   "sha256": "9c09262bb4fea67a280d3dd2ee1f2ba7c41350de6553ca63548d2f26c9787731",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-factor-app-BkjFT1rB.png": {
+   "bytes": 4124,
+   "sha256": "c1761a27b0d23236212bce1651d3670df425d25dcab7246070bee655c12b9f53",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-fandango-BV6UtUiH.svg": {
+   "bytes": 520,
+   "sha256": "08602dc4b6aee8366735041236d277529261fa2c3aa97bd38799c42588f8f61a",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-flixbus-app-BX8Fqo6m.png": {
+   "bytes": 71465,
+   "sha256": "555ecc4c6979df1dd942647e3f4600627a0e5d434c72cf1652291739505426bd",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-freshdirect-M1QuIMm0.png": {
+   "bytes": 12484,
+   "sha256": "19a89342e27b4b18229aebac27234a094907beffb0d0176c09103367e58c15f6",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-ftd-B-OIgYoQ.png": {
+   "bytes": 2277,
+   "sha256": "9c099d100f13bd2602b66484aa7e8bb79bc45985ced341ee506c3193278b101d",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-gamestop-app-AIpXZZWy.png": {
+   "bytes": 30396,
+   "sha256": "42ceab0fd85dc12ba1c4eee5836aa555ab32006ad888642132776c977be85e0d",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-gap-CxG66XSo.png": {
+   "bytes": 43588,
+   "sha256": "8cad31fbe77a59f0364f59c93b950475da67bb45586dd01509549934104fabcf",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-goodrx-app-B-byq-zB.png": {
+   "bytes": 55720,
+   "sha256": "1f87aa42fbea717f143cb972deb0ba32c93f101416f6a8efa2c947f29c27b45a",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-googlecalendar-DjDV0pSJ.svg": {
+   "bytes": 6693,
+   "sha256": "5f79aa99ca6e197bb27c76e6c74a1c8fbdd35207804879d5936aa057a7eb99b9",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-gopuff-Bn-keGem.png": {
+   "bytes": 4124,
+   "sha256": "4e8c25d9806423ffb773fc05e10c087f9516c1f83112a04ad1a13b273e37a9a3",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-greenchef-app-WnaL8JUB.png": {
+   "bytes": 57976,
+   "sha256": "7bc29fa48a23c998eef5b40c92d65fe96e68db258f407451b6211547c4360987",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-greyhound-app-C6H1tCXC.png": {
+   "bytes": 155252,
+   "sha256": "0c318f35672b0b5d214c224431aaf4bbf34b229f5db54383d0c277f14f1d0fc8",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-grovecollaborative-CW44Rz6x.svg": {
+   "bytes": 4365,
+   "sha256": "7ef71ea7d5c7cd064c4986f48c8189ce3d4937779d34559d6b209dad7f0ba65c",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-grubhub-DfJUqMBS.svg": {
+   "bytes": 1508,
+   "sha256": "1dba2a1236c57a7f2d3d8997daa89a2bbafcb2ce6c7d9a6b36d4d1e0c068609c",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-heb-DTsh7893.png": {
+   "bytes": 11572,
+   "sha256": "60f6dfacb2b2869a81ae390b1d456f7e094b8a6818ba068e2bef8bf3354a49f0",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-hellofresh-Bi-MorEk.svg": {
+   "bytes": 1387,
+   "sha256": "678c988e13592fe9c2ec7cd6cf2d3adc6f4603b86c33c7cac7f82cbb96c9428b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-hertz-app-DFFFFg68.png": {
+   "bytes": 32547,
+   "sha256": "b31d68d60e4900c9c61ad0f1f4189a6cf14c28893341441ab941556107e4e782",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-hilton-zz8cu8BI.svg": {
+   "bytes": 1303,
+   "sha256": "bedb6c4ac2ba826a81f5e4aad94228d41c65c9c5e8f3f24c61f2eb957d45e782",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-hm-app-Cu31PLJ7.png": {
+   "bytes": 91693,
+   "sha256": "aa1b040a07406306c9aa33da3231bbc48c3268e6f965a6d1df761d77fdde2f44",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-homechef-CJ3jT-0U.png": {
+   "bytes": 1706,
+   "sha256": "8a1f09f2b56fc89ba0752f3cdbe7faba25d9e4dbe0621e239ca99e0d4d482426",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-hotelscom-De1UvRlY.png": {
+   "bytes": 4880,
+   "sha256": "3c5e9a8fccef527a3cd63b7b754914c41105cd68791d619c3dc70c69f6bf989b",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-ikea-Cf6__Gsk.svg": {
+   "bytes": 1785,
+   "sha256": "3c87b16786036f20b7fd7fd40e94647576fb5ac9b78382836073aa6b66d7a4fd",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-instacart-DLzZfIyn.svg": {
+   "bytes": 594,
+   "sha256": "2e731af892aad8e4cdb5a53fa658eb80176bb4c22485625deeaf55af14be9baf",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-jetblue-C22niSDW.svg": {
+   "bytes": 1612,
+   "sha256": "77001d80cad6aa9b7b298cb5aaa216a3b3ab5d90f35b8304d790726f8e41377c",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-kayak-CvJl-Ncb.svg": {
+   "bytes": 247,
+   "sha256": "f130123cc5bc43e0bf02b46c6f1f49369bb0b86e6101115dafef3179b10d60e2",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-kohls-app-zHVwWspY.png": {
+   "bytes": 40909,
+   "sha256": "4a1bdc3037f6539da3f732d8913414f73100b1a990848ac3918adb4b807394ce",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-kroger-app-D5xByF-7.png": {
+   "bytes": 125068,
+   "sha256": "1fae854663294c85424d8e21d4f306172123fdcd3f3d361fa70daf4c6cc8abf8",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-lime-DoBLmDRM.png": {
+   "bytes": 15128,
+   "sha256": "8430d7979876437ef7ada04d12bec58daa55a5148ada3ccd2cb4f0d170794322",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-lowes-CBHDl6Kx.png": {
+   "bytes": 66824,
+   "sha256": "3fc5eff7ebfefb6ccf96597d5f3d92b333c931d5eace0d43a8a6dd799c288363",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-lululemon-app-D_ApADAj.png": {
+   "bytes": 107606,
+   "sha256": "efd3f492b516cacee67c6918161117abd11e304805e7aacaf4f34935b116109a",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-lyft-DoTTrgA1.svg": {
+   "bytes": 935,
+   "sha256": "5c700a0a8447613d0517f6671c4cfd10679ca4d32b1c6a67da0b62b2c87a945f",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-macys-D88p4Y6i.svg": {
+   "bytes": 241,
+   "sha256": "e24448d7c01b4d98995af9bbda67eb2cc37f4129fe16ea687a84e3424595680e",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-marriott-eIERuDHe.svg": {
+   "bytes": 415,
+   "sha256": "170c544a4b6cc83ee40397fcee3405633bab0659744ba4de795facd9bc61bd5e",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-mcdonalds-D32F5vzc.svg": {
+   "bytes": 418,
+   "sha256": "8b5f685f064c0a65483aa9268291b5ed9564f3ef0a6bda714ecdef5f137f73f6",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-michaels-app-CDwqcN9O.png": {
+   "bytes": 137291,
+   "sha256": "6115d2a2d96e5641c93b5d9769bb4465bb1fc1cc2ceb22ec0cc0895d12163350",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-minted-DgwGpUpy.png": {
+   "bytes": 40105,
+   "sha256": "edff8fb12d6b5ee7c7524a8c5c8aa01921940ebd6768c41297cc3d64c4921d08",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-misfitsmarket-DbO22R8E.png": {
+   "bytes": 15098,
+   "sha256": "51bf94370758b9adae18d59e0bb4d7ba4bc88c9e5a732a74baff88e748af034d",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-newegg-BlH-PFNR.svg": {
+   "bytes": 5435,
+   "sha256": "f9cbc53a4b580d9773962673aa3b8a9db0587fb4a9e25092ac1206ff3f30b1b1",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-nike-DBhs8mH-.svg": {
+   "bytes": 413,
+   "sha256": "c6a6aad263a0458db5704d81052bdf03dd79b3e46cfb137a835ac5c7f23954c7",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-nordstrom-app-B05mxYWX.png": {
+   "bytes": 12598,
+   "sha256": "22c5d2196d51dd71e1a2390fdcf1585f066b132534b0b456f4b22ec52e8d7ef3",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-officedepot-app-DONFPhga.png": {
+   "bytes": 102111,
+   "sha256": "bbe5afd60c1a4d6ca06d2121be0b3c30c10837cfa5d5d29acc6412f9805c2871",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-oldnavy-C-pPvzBM.png": {
+   "bytes": 3371,
+   "sha256": "5e98e0cdccef67d8f8d3f5c0c7be0196c82e8d4b48e53c3859938bf2c8078ab7",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-opentable-app-CFBUJzsb.png": {
+   "bytes": 50161,
+   "sha256": "71d047371a5b852703912e640978c10ddda8f08ccc6052aa08274f0e85bfa944",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-panerabread-app-CVCKGo3x.png": {
+   "bytes": 164205,
+   "sha256": "ca57e1dcd6929c88e40793ca95ca57475d56ae0b917440a4cea5263fe455b4f4",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-papajohns-app-BZv1p4kf.png": {
+   "bytes": 104832,
+   "sha256": "4d7f6a40ab083ab5b5ff6ed4eb2e90371d51e6f61114270fc260446961192023",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-parkwhiz-app-taFyUH02.png": {
+   "bytes": 145457,
+   "sha256": "ce478022d09fc7798d111192ade74589d8b9768d4e3e072d4c8ba882d2f8041c",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-petco-CE6ciiXr.png": {
+   "bytes": 7430,
+   "sha256": "1577ca3e5307214b1a9e4e9e92dae90d8205dfe84e5ef3f28f7236ac69c9a2f3",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-petsmart-FE3p8Rys.png": {
+   "bytes": 100767,
+   "sha256": "9edd92b8e8b88b0e309025ffa045153a5922fc686ae54ea9f482dcb0b7095705",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-pizzahut-4D_K4hf4.png": {
+   "bytes": 2785,
+   "sha256": "a0358228323bcb8acebb3071fbc408cf80a8a9642e08020b1e6dd8798cf7cdea",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-postmates-BN-jZpZ0.svg": {
+   "bytes": 2709,
+   "sha256": "37ea688792cf15498139e11bf2969a4ba510cd80b0ecd464f72f6517c95e4ac7",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-priceline-v9MHc_8D.svg": {
+   "bytes": 854,
+   "sha256": "3c17e9f7507f5f5520d1a4a3fd0ce6ac415d79514171f91cb0df97921298dd45",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-publix-OK-xzZKH.png": {
+   "bytes": 10363,
+   "sha256": "180d10622e9b33b3ef228ee6f316fec8fd0a81f7a86cfec67c8f2d3012f77ae0",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-rei-CMUx0TQj.png": {
+   "bytes": 3352,
+   "sha256": "09f25e6182b64c7148b0afea92dc7a9a97bdd292c62bc56ee5c6d7bfe3ec0310",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-renttherunway-DxwjU6ZH.png": {
+   "bytes": 1900,
+   "sha256": "b9bd05c2a9d0cd7c9f0d12afbe35975ddfb4a72372e0440e8a5bbca22a518112",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-resy-CkTDYugi.png": {
+   "bytes": 6721,
+   "sha256": "3f258ae29f3d54ebe60eba9e042b2749dea0db9cc6bcc75e1fb0112720b42f6f",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-rover-BSrT6h2S.png": {
+   "bytes": 6651,
+   "sha256": "78cdbaf3640cd203eda298b5ddf37e3b32e00fdf8b27f3c49373f3189f911b0a",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-safeway-app-Dm-W5fe-.png": {
+   "bytes": 57183,
+   "sha256": "083573ac3029991c102029e4a5f3fb5f9098e0e9adae4f896a292211d73bda2d",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-samsclub-DgpEE_U2.svg": {
+   "bytes": 451,
+   "sha256": "863f34b297118b644fe79c661fa6901a1f105f7d2e3222ac8fd95adcbdbcf8ac",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-seamless-7HL9GwaC.svg": {
+   "bytes": 972,
+   "sha256": "ba12787f19780e82de081febb679bc3679718264a9dc2a4ae79f5bda54b57673",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-seatgeek-Dkhv9qVZ.svg": {
+   "bytes": 1832,
+   "sha256": "3a0d228d4bba70dbbf73ba8830978ef89f6410344527a02de671f73a37867e5e",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-sephora-app-BDNEPlaF.png": {
+   "bytes": 16882,
+   "sha256": "c75631a65bc98b68f9adad71fea6480ad809c849e82c61ee2466171ffe1b9e2a",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-shein-app-CcfjM35N.png": {
+   "bytes": 29742,
+   "sha256": "f55d0b1ddfcc5816d2612901a862214c44e2d6b986efc9e10271c454045ac853",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-shipt-B37FdDoz.png": {
+   "bytes": 7813,
+   "sha256": "c7cbc5ee2c561515207e61e56e8fed8683f19e0d0c3202238d020372dc0fabf6",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-shoprite-app-cQjKwbOt.png": {
+   "bytes": 301638,
+   "sha256": "3a3810c2524a808cbcf3c5a55b9f1b2b25942deded50e77d2ad7efefae27772a",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-shutterfly-app--34sOdEw.png": {
+   "bytes": 54434,
+   "sha256": "a1dcd58c5e7456fe89e33b2b4798a8a9970e8b89b7815ca93207bdda7eeda74b",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-southwestairlines-Df8mmXvo.svg": {
+   "bytes": 641,
+   "sha256": "7a3004f932d6500f102d0c3b9f76dff5b9d6575a6dfe121182ceb131e3b5de5b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-spothero-app-wHqXB9NE.png": {
+   "bytes": 57841,
+   "sha256": "fe82845292121c957ed1c7bf3f8198e2afbfa5f37ae53a04a7c8757a65f67ff9",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-staples-DIPzIU_o.png": {
+   "bytes": 1641,
+   "sha256": "86d7c79a098c4f2becc03194e21fa82e00febce24cbdef82bc6191a0c427a984",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-starbucks-BhqGqRuF.svg": {
+   "bytes": 7723,
+   "sha256": "e8a397a07e93c0a4167c84707e4b6a825b3ec652cb6e7a0d463f3bdb95269a85",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-stopshop-app-l3cyX_3J.png": {
+   "bytes": 74248,
+   "sha256": "b47f93beb786dfb440bb422d10c2da749c87a3e705d5e30e8c398fcbde940798",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-stubhub-CYsRzpvW.svg": {
+   "bytes": 2458,
+   "sha256": "a7cd03e1dba7ec743ee8c42cd46e0148f8dc4c2da77987c489909c1c701178f3",
+   "type": "image/svg+xml"
+  },
   "/zoegent-assets/zoegent-red-style-6bb674b6714333a9.css": {
    "bytes": 1200919,
    "sha256": "6bb674b6714333a9107293fcf2615516b268564d4a127f2fa1d7e4b5b00569b3",
+   "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-style-D1vQ4DSV.css": {
+   "bytes": 1208389,
+   "sha256": "c93c9c58ab96955bff258233b55cf381b8d5b64f16247ef5592f5d226dcca677",
    "type": "text/css; charset=utf-8"
   },
   "/zoegent-assets/zoegent-red-style-DwCwaE_e.css": {
@@ -100,6 +690,176 @@
    "bytes": 1198421,
    "sha256": "cc74a7f288f03b0a1b0585909dc907f17e7b02fe011c4dc27969e70587fb1e6a",
    "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-subway-Y6SHTBQ9.png": {
+   "bytes": 63325,
+   "sha256": "fa2c9055048b4e780b81c2f5091bedd7d8ef636bab8e205430f8920a5989cf4b",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-sweetgreen-CAhZsQBr.svg": {
+   "bytes": 1248,
+   "sha256": "d3e1f3aedf5d6fd1a74a70e98b4da329aabf1fa88f0081f27963646704414711",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-tacobell-Q9lT2SW_.svg": {
+   "bytes": 2260,
+   "sha256": "cfe589977c2bc93a5c62afe39effec1f537af057b782813523afaca888ee606b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-target-ByNemsq5.svg": {
+   "bytes": 472,
+   "sha256": "511fdc936522719f761d7042f88d20239b3077976c09afc426f0ba0f6a2c6fae",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-taskrabbit-app-DgawshFq.png": {
+   "bytes": 121039,
+   "sha256": "2ee8f7ed58cc79b3cadf9093c377d0983134600275be6bcb5098dda8983bbf3c",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-temu-app-BvPkj93W.png": {
+   "bytes": 152919,
+   "sha256": "cb9892f796da3f64323676584afc5b079619922328939bfb74ee4de48645b7d5",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-thefarmersdog-DT6ryhxo.png": {
+   "bytes": 35631,
+   "sha256": "a511d8e3820beda709133a131ef6cda5594cacbbfd74a8b781f6445b5059d861",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-thehomedepot-app-DtSOK6lD.png": {
+   "bytes": 252264,
+   "sha256": "c0f52f11b8b416624133d896451fc672ff7e2868e808dab92944d8da08ff7d8f",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-thrivemarket-BbMK8H6A.png": {
+   "bytes": 6861,
+   "sha256": "82964fad144b11fc86ed8cd5cc4eba6e7e964729a9ea829497f893c777247730",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-thumbtack-CEpDw5Nu.svg": {
+   "bytes": 389,
+   "sha256": "af8fc99b8304203fcc1ec1881585b87f84c38e4f1f998fab9401b0a4a3307463",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-ticketmaster-DEdctDra.svg": {
+   "bytes": 4453,
+   "sha256": "d029e7008fc6c4e61941c04ece7aa7fdba54187a67299659201ee0147f9909f6",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-tjmaxx-app-KnjEioUj.png": {
+   "bytes": 60935,
+   "sha256": "ad4372433877faabc257971bf0d6a6e729a598c63c1f71bf2074945dead74f9a",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-tock-WWOl-JlA.png": {
+   "bytes": 7193,
+   "sha256": "77976cb93644c5cede687b2eddb283b1ca89bc531a9c28df6e26f61c7a67d251",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-turo-app-P_IBsYN6.png": {
+   "bytes": 35082,
+   "sha256": "f8dd4a35cd544f1e389a80d4412204c2ef0fe1729e28e25904f17eda55370258",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-uber-Dm1r4Q9F.svg": {
+   "bytes": 948,
+   "sha256": "29eaa0ec30571c0694e7e42ab34816adb5955e414248c240b2b82dee3d8b75ca",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-ubereats-DoRQhMkR.svg": {
+   "bytes": 2338,
+   "sha256": "b0e0cbe54184ebb7a714e110d4aaaa2d648a35e5671c995549703d0132749ca8",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-ultabeauty-CS0W3CYU.png": {
+   "bytes": 27947,
+   "sha256": "3c57c91c86cdf4503cef7ea176d876d31a1d4a75526fcd1797b119e6b73c382e",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-united-BYUHQDJQ.png": {
+   "bytes": 95034,
+   "sha256": "c3d45c400bb2808bdd5011245aa01e0bc898674bdb9f01ce929850685aa7a9f3",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-vistaprint-KY4r-Jm0.png": {
+   "bytes": 2868,
+   "sha256": "ff7ed7d262157c4e2f2d911b703c03c59a452ca7091873487a7c0aeb0eae04c3",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-vrbo-CnR4wucl.png": {
+   "bytes": 14007,
+   "sha256": "e1b0d479e67d1f54f00a7030f9f8c359a7c6d4eb98a0a493669a262c82f64611",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-wag-app-CyD8RxGc.png": {
+   "bytes": 66562,
+   "sha256": "6f738114e5c487a322b9a7cb5d93752123bcd5df2ef17eb10a6fb2e84f2b824d",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-walgreens-app-D9mbirdk.png": {
+   "bytes": 102445,
+   "sha256": "9c8d842426b3664ddb57a372dc2a3e83f89fbb6de783bf07b3e04fa6de190e49",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-walmart-app-nVLpdM9-.png": {
+   "bytes": 88650,
+   "sha256": "8c50d3c7555e731475066939f6e69ace25825d2fdcdf9aa6ac90d6f0d2f3c183",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-warbyparker-app-Di9F0Vew.png": {
+   "bytes": 46511,
+   "sha256": "1c750cd7646115ce4cfeb1ed5728fa639720950ecbda829a881d5e0a475c3f18",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-wayfair-CBw6-iwD.png": {
+   "bytes": 2298,
+   "sha256": "22edb9d49884a4619227cdae32d26cc8404e289ebc55156f3ad82eb63dc20d55",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-waymo-C3XqJuhC.png": {
+   "bytes": 10059,
+   "sha256": "ace323fb7dd8fa3344da84ca6c0a7c44085d98273440ee964f303e567ccf4102",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-weee-app-y-m0VETJ.png": {
+   "bytes": 133883,
+   "sha256": "e8c32df0f144a10f67e6e55993a0c177975ab10bf3243e4fa242caf5a684e608",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-wegmans-YbTSeRee.svg": {
+   "bytes": 11377,
+   "sha256": "b0fdec41204c582f34a0e110b60677292067c8ea013d4d8c81861520e284f06b",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-wendys-DWWAEoXo.svg": {
+   "bytes": 1178,
+   "sha256": "561e2a85803d4bfab39833617146708ffcc475fea001eab3b3a107adb08d41b3",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-wholefoodsmarket-app-DdGk3NDc.png": {
+   "bytes": 112096,
+   "sha256": "365cbbdd706c90e79145300c10ef0bba164a07c8d2cfe88872c2234144f4312e",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-williamssonoma-Xe8YpCOC.png": {
+   "bytes": 31386,
+   "sha256": "77c1c1eee0a4bcf27e6aca2c19ea5d05c39329a25003d3c52ffd0a8e535f9569",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-wingstop-app-C_oWrkcG.png": {
+   "bytes": 226643,
+   "sha256": "ddbc11305de83cb10c12aeb1313f91952a4cbf6bf5cbebce5356e5837f8b16a7",
+   "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-zara-CBCWzf7S.svg": {
+   "bytes": 1203,
+   "sha256": "190489396b5f3aa27b206e9e691b3c06da5ff57d3ab52cf00ee3d36043308cfe",
+   "type": "image/svg+xml"
+  },
+  "/zoegent-assets/zoegent-red-zipcar-app-DgJ4FnRX.png": {
+   "bytes": 64755,
+   "sha256": "b40cc59fdcae3000c1ef2cfd6bd969f70ccba3ad889896b72b0790de154d4889",
+   "type": "image/png"
   },
   "/zoegent-assets/zoegent-red-zoegent-app-icon-BKMf5ZLF.png": {
    "bytes": 16184,
