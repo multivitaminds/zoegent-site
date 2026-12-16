@@ -2,9 +2,49 @@
  "copied": "2026-12-12",
  "files": {
   "/": {
-   "bytes": 2861,
+   "bytes": 3019,
    "saved_as": "zoegent-live.html",
-   "sha256": "c10516e2ff72a95787dfaf0c86c0c2b1eb111cdddbbb5791006fbcc410d3e47b"
+   "sha256": "7cca994a2328dae4fa6607117b631705c007c778b107b2a361a73e2a53f20d28"
+  },
+  "/zoegent-assets/hey-zoe-15838beb6ca77d3d.css": {
+   "bytes": 8428,
+   "sha256": "15838beb6ca77d3d414fc72d0e2a278eb2a528e2e07d054bbcf2eae971208f0e",
+   "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-assets/hey-zoe-36dff061e3e47ace.js": {
+   "bytes": 34477,
+   "sha256": "36dff061e3e47ace31ac19cd15ef0a22fcb5277993617dc0ca557495890757d9",
+   "type": "application/javascript; charset=utf-8"
+  },
+  "/zoegent-assets/hey-zoe-bright-57c895f63c88ff5f.mp3": {
+   "bytes": 32109,
+   "sha256": "57c895f63c88ff5f9ef6794c7cb130d78a98b3451cad7b1f7b3693369fcda7f3",
+   "type": "audio/mpeg"
+  },
+  "/zoegent-assets/hey-zoe-gentle-6a9af6866943b2de.mp3": {
+   "bytes": 31341,
+   "sha256": "6a9af6866943b2de614a86e08678ca77ae3a8b68010db4dfa82685f029356651",
+   "type": "audio/mpeg"
+  },
+  "/zoegent-assets/hey-zoe-jasper-74265846397e9f25.mp3": {
+   "bytes": 26349,
+   "sha256": "74265846397e9f2524d45dacd695718befe00c190e02e5079b7e46f05b98aa98",
+   "type": "audio/mpeg"
+  },
+  "/zoegent-assets/hey-zoe-warm-82a4943dbfca16fe.mp3": {
+   "bytes": 23085,
+   "sha256": "82a4943dbfca16fe6e846a29b3f89a57ef4fd3d5166abe3af33df15c4deaa36d",
+   "type": "audio/mpeg"
+  },
+  "/zoegent-assets/hey-zoe-willow-baa721789e627946.mp3": {
+   "bytes": 27885,
+   "sha256": "baa721789e627946a4b67de2126b55490dda9229604110e7a649307f46b0dc76",
+   "type": "audio/mpeg"
+  },
+  "/zoegent-assets/hey-zoe-zoe-9f7e51e49e98e722.mp3": {
+   "bytes": 22509,
+   "sha256": "9f7e51e49e98e72227b8973883f1aecc492657c9d4747c917ff168f33cb22fe7",
+   "type": "audio/mpeg"
   },
   "/zoegent-assets/zoegent-red-076ce6974a349d76276702c2.js": {
    "bytes": 8382702,
