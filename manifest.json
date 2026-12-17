@@ -931,6 +931,11 @@
    "bytes": 1381004,
    "type": "text/html; charset=utf-8"
   },
+  "/zoegent-workspace.html": {
+   "sha256": "1bb5ddf18a44a85aa367418e69d71e29dfb6a673919c36d3de6e6f68b91c6cf4",
+   "bytes": 1586836,
+   "type": "text/html; charset=utf-8"
+  },
   "/zoegent/brands/1800contacts.svg": {
    "bytes": 2168,
    "sha256": "deafe363eecf57a116d44165ae47d80c6a4561b81019b632a11929258ee57b76",

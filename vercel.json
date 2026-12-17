@@ -61,6 +61,23 @@
       ]
     },
     {
+      "source": "/zoegent-workspace.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
       "source": "/zoegent-phone-pilot.html",
       "headers": [
         {
@@ -105,6 +122,11 @@
       ],
       "destination": "https://zoegent.com/:path*",
       "statusCode": 308
+    },
+    {
+      "source": "/zoegent-assets/workspace-5eec4b061d9565fb.html",
+      "destination": "/zoegent-workspace.html",
+      "statusCode": 307
     },
     {
       "source": "/zoegent",
