@@ -926,6 +926,11 @@
    "sha256": "b18c42eacd4d3d88b61fdf4d848bc41dec687394de8e8c7ffa2f14a20daab3ca",
    "type": "image/png"
   },
+  "/zoegent-assets/workspace-5eec4b061d9565fb.html": {
+   "sha256": "5eec4b061d9565fb98f294395ef7b99e3f6fc376409f9deb8b8789f19c901fb1",
+   "bytes": 1381004,
+   "type": "text/html; charset=utf-8"
+  },
   "/zoegent/brands/1800contacts.svg": {
    "bytes": 2168,
    "sha256": "deafe363eecf57a116d44165ae47d80c6a4561b81019b632a11929258ee57b76",
