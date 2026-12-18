@@ -2,9 +2,9 @@
  "copied": "2026-12-12",
  "files": {
   "/": {
-   "bytes": 2995,
+   "bytes": 3082,
    "saved_as": "zoegent-live.html",
-   "sha256": "3307686884b18b659ec61545089f07166db2cb0f11e953432c735babdb637534"
+   "sha256": "92c9c4fed0d6f537a95fe45398d1acfb2685871da42b6f66d3635cbc90de8f17"
   },
   "/zoegent-assets/hey-zoe-15838beb6ca77d3d.css": {
    "bytes": 8428,
@@ -50,6 +50,11 @@
    "bytes": 22509,
    "sha256": "9f7e51e49e98e72227b8973883f1aecc492657c9d4747c917ff168f33cb22fe7",
    "type": "audio/mpeg"
+  },
+  "/zoegent-assets/workspace-5eec4b061d9565fb.html": {
+   "sha256": "5eec4b061d9565fb98f294395ef7b99e3f6fc376409f9deb8b8789f19c901fb1",
+   "bytes": 1381004,
+   "type": "text/html; charset=utf-8"
   },
   "/zoegent-assets/zoegent-red-076ce6974a349d76276702c2.js": {
    "bytes": 8382702,
@@ -901,6 +906,16 @@
    "sha256": "377f9b6b41b933968a90fcfeb537ad4cbffa805cf697779266c9eed2af5db268",
    "type": "image/png"
   },
+  "/zoegent-assets/zoegent-studio-693b77d4f32ee9b8.woff2": {
+   "bytes": 352240,
+   "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+   "type": "font/woff2"
+  },
+  "/zoegent-assets/zoegent-studio-6cd4c7a27b080c17.css": {
+   "bytes": 5279,
+   "sha256": "6cd4c7a27b080c17b6574ea7ff0a5e9f95c934b131a6b725f9a33bc308d82bf9",
+   "type": "text/css; charset=utf-8"
+  },
   "/zoegent-call-assets/zoegent-call-B9VbvUmH.css": {
    "bytes": 7081,
    "sha256": "773d4eaf81ef7b93c8f9e8345830ceff23cc3ec817bae48706880c14c38858f3",
@@ -925,11 +940,6 @@
    "bytes": 234082,
    "sha256": "b18c42eacd4d3d88b61fdf4d848bc41dec687394de8e8c7ffa2f14a20daab3ca",
    "type": "image/png"
-  },
-  "/zoegent-assets/workspace-5eec4b061d9565fb.html": {
-   "sha256": "5eec4b061d9565fb98f294395ef7b99e3f6fc376409f9deb8b8789f19c901fb1",
-   "bytes": 1381004,
-   "type": "text/html; charset=utf-8"
   },
   "/zoegent-workspace.html": {
    "sha256": "1bb5ddf18a44a85aa367418e69d71e29dfb6a673919c36d3de6e6f68b91c6cf4",
