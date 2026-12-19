@@ -4,7 +4,7 @@
   "/": {
    "bytes": 3175,
    "saved_as": "zoegent-live.html",
-   "sha256": "8870b00333fce7a49883324bd858188ec43b0cf9ad05415bd5b0be0906808355"
+   "sha256": "2d677de6f0a770f5793500e07fca5440ccba78e2ec004a090a1cdae9778000e6"
   },
   "/zoegent-assets/hey-zoe-15838beb6ca77d3d.css": {
    "bytes": 8428,
@@ -916,6 +916,11 @@
    "sha256": "47142a276fe10d2ed98b94b503ba61b5d4eca05b24a9a8097b7507a4c498cf53",
    "type": "text/css; charset=utf-8"
   },
+  "/zoegent-assets/zoegent-studio-5896d2c263325d8d.css": {
+   "bytes": 28110,
+   "sha256": "5896d2c263325d8dc5f7e21e5efcf373710f37815ad5f42f812770fed5b888db",
+   "type": "text/css; charset=utf-8"
+  },
   "/zoegent-assets/zoegent-studio-693b77d4f32ee9b8.woff2": {
    "bytes": 352240,
    "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
@@ -930,6 +935,11 @@
    "bytes": 5289,
    "sha256": "a6c7f28b0b3e8cf7d227e655279c4fed5bfcf11f0b7b643605a4ee5da8be9642",
    "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-studio-b473ae1fa2a74150.js": {
+   "bytes": 32310,
+   "sha256": "b473ae1fa2a7415098e663d37a4cddd97943ef68b6ba4466f31c6901b5fdff6c",
+   "type": "application/javascript; charset=utf-8"
   },
   "/zoegent-assets/zoegent-studio-b713df434133e8f4.js": {
    "bytes": 23655,
