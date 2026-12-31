@@ -4,11 +4,11 @@
   "/": {
    "bytes": 3339,
    "saved_as": "zoegent-live.html",
-   "sha256": "00a5843a160ed3ebe4f62ebe1fcb996d0b4fbc50b5da35d8389dcf1894bdf9e3"
+   "sha256": "8d1679450eaff405f9fa56e32ef345139bbd3f90968b284708861757ba078a7d"
   },
-  "/zoegent-assets/dbcrow-359ddbea79182e5c.js": {
+  "/zoegent-assets/dbcrow-8550d0ceb8340de5.js": {
    "bytes": 8427,
-   "sha256": "359ddbea79182e5c4d48d4ba4de09e5b5fb418bddee2b89381a322fbd35d79ef",
+   "sha256": "8550d0ceb8340de51ef3454eb75d822a3c09e31a1d77854588f4e79c17eef4be",
    "type": "application/javascript; charset=utf-8"
   },
   "/zoegent-assets/dbcrow-a7dfafdadbce85c8.css": {
@@ -16,9 +16,9 @@
    "sha256": "a7dfafdadbce85c86fc3cd44cb1862007e7195b8fe58562a3424438fbd02ecde",
    "type": "text/css; charset=utf-8"
   },
-  "/zoegent-assets/dbcrow-abd0c2a4eba52142.svg": {
-   "bytes": 497,
-   "sha256": "abd0c2a4eba52142d6b1b6c610e4b0298217de7f9356637c4b4a64a7241d302e",
+  "/zoegent-assets/dbcrow-389163ecf2e4f259.svg": {
+   "bytes": 493,
+   "sha256": "389163ecf2e4f2590b28a2e9ac86a3911914aa0c7aac6ca69b9cd5e6fbb35d54",
    "type": "image/svg+xml"
   },
   "/zoegent-assets/hey-zoe-15838beb6ca77d3d.css": {
