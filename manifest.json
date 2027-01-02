@@ -4,7 +4,7 @@
   "/": {
    "bytes": 3347,
    "saved_as": "zoegent-live.html",
-   "sha256": "c4f8986c28e776db2d7c14be15bd815b80473d0b144fad85d4f6adc757954761"
+   "sha256": "c2d35e5d0b41195d38e48d7c2ed4452a420b691349fc238de6d031c261d8bf4e"
   },
   "/zoegent-assets/dbcrow-29d0d717d5a89cb1.svg": {
    "bytes": 914,
@@ -390,6 +390,11 @@
    "bytes": 34031,
    "sha256": "9c09262bb4fea67a280d3dd2ee1f2ba7c41350de6553ca63548d2f26c9787731",
    "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-f26b504fffe90372.js": {
+   "bytes": 8554554,
+   "sha256": "f26b504fffe9037288da0f5c5fa1a91f1c78861b7be0dcb0de6dccd3b8158a03",
+   "type": "application/javascript; charset=utf-8"
   },
   "/zoegent-assets/zoegent-red-factor-app-BkjFT1rB.png": {
    "bytes": 4124,
