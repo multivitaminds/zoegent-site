@@ -4,7 +4,7 @@
   "/": {
    "bytes": 3347,
    "saved_as": "zoegent-live.html",
-   "sha256": "3d587817bc3f2b9191b38786a21d7d11f70d7dc019795e0bb3bfa3ed09026a8d"
+   "sha256": "4b5d018fdeea8fc380685b7147c57c62a7d8b0ee9ca0f4db85e6a53aa812e548"
   },
   "/zoegent-assets/dbcrow-29d0d717d5a89cb1.svg": {
    "bytes": 914,
@@ -245,6 +245,11 @@
    "bytes": 925,
    "sha256": "1a3fe49406d3f406f401006c82065afc7e2fcbaafae189b694a0b56669253c48",
    "type": "image/png"
+  },
+  "/zoegent-assets/zoegent-red-bb4f6d711335382c.js": {
+   "bytes": 8553751,
+   "sha256": "bb4f6d711335382c69c07f2a65370f95a4b0136dab2dea15da29eaaf17e09c76",
+   "type": "application/javascript; charset=utf-8"
   },
   "/zoegent-assets/zoegent-red-bestbuy-app-T0hdbIWE.png": {
    "bytes": 105467,
@@ -759,6 +764,11 @@
   "/zoegent-assets/zoegent-red-style-DwCwaE_e.css": {
    "bytes": 1187898,
    "sha256": "ccf891306d62daae9b42ca9fbc97b8c60b96e3dd6e5b44e1d07a3b4102f291a6",
+   "type": "text/css; charset=utf-8"
+  },
+  "/zoegent-assets/zoegent-red-style-FwQGEWbq.css": {
+   "bytes": 1247728,
+   "sha256": "5c2c955104a28a91d415a185b2f149bf9b74a94ca97f664780e554d0fbd62e7d",
    "type": "text/css; charset=utf-8"
   },
   "/zoegent-assets/zoegent-red-style-Hv4nTz9b.css": {
